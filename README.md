@@ -24,7 +24,7 @@ The dataset partitioning and metadata are managed via `split.csv`, which contain
 
 ---
 
-## 🚀 How to Use This Repository
+## How to Use This Repository
 
 You can run this project locally on your machine or directly in the cloud using Google Colab.
 
@@ -57,7 +57,7 @@ You can run this project locally on your machine or directly in the cloud using 
 
 ---
 
-## 🧠 Models Evaluated & Architectural Rationale
+##  Models Evaluated & Architectural Rationale
 
 Working with small medical datasets ($N < 300$) presents unique challenges, primarily overfitting and difficulty capturing fine-grained boundary details. We selected 6 distinct architectures to evaluate different inductive biases, multi-scale feature extraction methods, and decoder designs:
 
@@ -78,7 +78,7 @@ Working with small medical datasets ($N < 300$) presents unique challenges, prim
 
 ---
 
-## ⚙️ Hyperparameters Explored
+##  Hyperparameters Explored
 
 To find the optimal training regime for a small dataset and prevent overfitting, the following hyperparameter search space was explored across the models:
 
@@ -93,7 +93,8 @@ To find the optimal training regime for a small dataset and prevent overfitting,
 
 ---
 
-## 📊 Experimental Results (Test Set: $N = 32$)
+##  Experimental Results (Test Set: $N = 32$)
+
 
 The table below summarizes the best-performing hyperparameter configuration for each architecture evaluated on the unseen test split (`test = 32` images).
 
