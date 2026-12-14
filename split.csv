@@ -1,0 +1,276 @@
+image_id,group,positive,old_split,annotator,path,mask_path
+DERM_191939,62,0,test,,student_dermoscopy_segmentation_dataset_v1_1024_separated/not pigment/test/DERM_191939.jpg,masks/negative/DERM_191939.png
+DERM_195225,26,0,test,,student_dermoscopy_segmentation_dataset_v1_1024_separated/not pigment/test/DERM_195225.jpg,masks/negative/DERM_195225.png
+DERM_227622,74,0,test,,student_dermoscopy_segmentation_dataset_v1_1024_separated/not pigment/test/DERM_227622.jpg,masks/negative/DERM_227622.png
+DERM_340575,273,0,test,,student_dermoscopy_segmentation_dataset_v1_1024_separated/not pigment/test/DERM_340575.jpg,masks/negative/DERM_340575.png
+DERM_453956,249,0,test,,student_dermoscopy_segmentation_dataset_v1_1024_separated/not pigment/test/DERM_453956.jpg,masks/negative/DERM_453956.png
+DERM_543652,385,0,test,,student_dermoscopy_segmentation_dataset_v1_1024_separated/not pigment/test/DERM_543652.jpg,masks/negative/DERM_543652.png
+DERM_594715,161,0,test,,student_dermoscopy_segmentation_dataset_v1_1024_separated/not pigment/test/DERM_594715.jpg,masks/negative/DERM_594715.png
+DERM_660214,438,0,test,,student_dermoscopy_segmentation_dataset_v1_1024_separated/not pigment/test/DERM_660214.jpg,masks/negative/DERM_660214.png
+DERM_683180,363,0,test,,student_dermoscopy_segmentation_dataset_v1_1024_separated/not pigment/test/DERM_683180.jpg,masks/negative/DERM_683180.png
+DERM_725725,69,0,test,,student_dermoscopy_segmentation_dataset_v1_1024_separated/not pigment/test/DERM_725725.jpg,masks/negative/DERM_725725.png
+DERM_877580,50,0,test,,student_dermoscopy_segmentation_dataset_v1_1024_separated/not pigment/test/DERM_877580.jpg,masks/negative/DERM_877580.png
+ISIC_0031640,964,0,test,,student_dermoscopy_segmentation_dataset_v1_1024_separated/not pigment/test/ISIC_0031640.jpg,masks/negative/ISIC_0031640.png
+ISIC_0060868,1498,0,test,,student_dermoscopy_segmentation_dataset_v1_1024_separated/not pigment/test/ISIC_0060868.jpg,masks/negative/ISIC_0060868.png
+ISIC_0062095,1380,0,test,,student_dermoscopy_segmentation_dataset_v1_1024_separated/not pigment/test/ISIC_0062095.jpg,masks/negative/ISIC_0062095.png
+ISIC_0063269,1165,0,test,,student_dermoscopy_segmentation_dataset_v1_1024_separated/not pigment/test/ISIC_0063269.jpg,masks/negative/ISIC_0063269.png
+ISIC_0071964,1968,0,test,,student_dermoscopy_segmentation_dataset_v1_1024_separated/not pigment/test/ISIC_0071964.jpg,masks/negative/ISIC_0071964.png
+DERM_146045,60,0,train,,student_dermoscopy_segmentation_dataset_v1_1024_separated/not pigment/train/DERM_146045.jpg,masks/negative/DERM_146045.png
+DERM_176462,105,0,train,,student_dermoscopy_segmentation_dataset_v1_1024_separated/not pigment/train/DERM_176462.jpg,masks/negative/DERM_176462.png
+DERM_192431,120,0,train,,student_dermoscopy_segmentation_dataset_v1_1024_separated/not pigment/train/DERM_192431.jpg,masks/negative/DERM_192431.png
+DERM_210227,154,0,train,,student_dermoscopy_segmentation_dataset_v1_1024_separated/not pigment/train/DERM_210227.jpg,masks/negative/DERM_210227.png
+DERM_215455,19,0,train,,student_dermoscopy_segmentation_dataset_v1_1024_separated/not pigment/train/DERM_215455.jpg,masks/negative/DERM_215455.png
+DERM_229223,56,0,train,,student_dermoscopy_segmentation_dataset_v1_1024_separated/not pigment/train/DERM_229223.jpg,masks/negative/DERM_229223.png
+DERM_261850,11,0,train,,student_dermoscopy_segmentation_dataset_v1_1024_separated/not pigment/train/DERM_261850.jpg,masks/negative/DERM_261850.png
+DERM_357616,281,0,train,,student_dermoscopy_segmentation_dataset_v1_1024_separated/not pigment/train/DERM_357616.jpg,masks/negative/DERM_357616.png
+DERM_366528,107,0,train,,student_dermoscopy_segmentation_dataset_v1_1024_separated/not pigment/train/DERM_366528.jpg,masks/negative/DERM_366528.png
+DERM_376447,223,0,train,,student_dermoscopy_segmentation_dataset_v1_1024_separated/not pigment/train/DERM_376447.jpg,masks/negative/DERM_376447.png
+DERM_383629,302,0,train,,student_dermoscopy_segmentation_dataset_v1_1024_separated/not pigment/train/DERM_383629.jpg,masks/negative/DERM_383629.png
+DERM_444203,330,0,train,,student_dermoscopy_segmentation_dataset_v1_1024_separated/not pigment/train/DERM_444203.jpg,masks/negative/DERM_444203.png
+DERM_457155,335,0,train,,student_dermoscopy_segmentation_dataset_v1_1024_separated/not pigment/train/DERM_457155.jpg,masks/negative/DERM_457155.png
+DERM_475827,114,0,train,,student_dermoscopy_segmentation_dataset_v1_1024_separated/not pigment/train/DERM_475827.jpg,masks/negative/DERM_475827.png
+DERM_502205,150,0,train,,student_dermoscopy_segmentation_dataset_v1_1024_separated/not pigment/train/DERM_502205.jpg,masks/negative/DERM_502205.png
+DERM_532010,191,0,train,,student_dermoscopy_segmentation_dataset_v1_1024_separated/not pigment/train/DERM_532010.jpg,masks/negative/DERM_532010.png
+DERM_545145,37,0,train,,student_dermoscopy_segmentation_dataset_v1_1024_separated/not pigment/train/DERM_545145.jpg,masks/negative/DERM_545145.png
+DERM_587633,87,0,train,,student_dermoscopy_segmentation_dataset_v1_1024_separated/not pigment/train/DERM_587633.jpg,masks/negative/DERM_587633.png
+DERM_599342,405,0,train,,student_dermoscopy_segmentation_dataset_v1_1024_separated/not pigment/train/DERM_599342.jpg,masks/negative/DERM_599342.png
+DERM_625058,53,0,train,,student_dermoscopy_segmentation_dataset_v1_1024_separated/not pigment/train/DERM_625058.jpg,masks/negative/DERM_625058.png
+DERM_627228,67,0,train,,student_dermoscopy_segmentation_dataset_v1_1024_separated/not pigment/train/DERM_627228.jpg,masks/negative/DERM_627228.png
+DERM_656405,437,0,train,,student_dermoscopy_segmentation_dataset_v1_1024_separated/not pigment/train/DERM_656405.jpg,masks/negative/DERM_656405.png
+DERM_656669,313,0,train,,student_dermoscopy_segmentation_dataset_v1_1024_separated/not pigment/train/DERM_656669.jpg,masks/negative/DERM_656669.png
+DERM_665784,300,0,train,,student_dermoscopy_segmentation_dataset_v1_1024_separated/not pigment/train/DERM_665784.jpg,masks/negative/DERM_665784.png
+DERM_665824,4,0,train,,student_dermoscopy_segmentation_dataset_v1_1024_separated/not pigment/train/DERM_665824.jpg,masks/negative/DERM_665824.png
+DERM_682697,67,0,train,,student_dermoscopy_segmentation_dataset_v1_1024_separated/not pigment/train/DERM_682697.jpg,masks/negative/DERM_682697.png
+DERM_725781,465,0,train,,student_dermoscopy_segmentation_dataset_v1_1024_separated/not pigment/train/DERM_725781.jpg,masks/negative/DERM_725781.png
+DERM_740693,52,0,train,,student_dermoscopy_segmentation_dataset_v1_1024_separated/not pigment/train/DERM_740693.jpg,masks/negative/DERM_740693.png
+DERM_773144,148,0,train,,student_dermoscopy_segmentation_dataset_v1_1024_separated/not pigment/train/DERM_773144.jpg,masks/negative/DERM_773144.png
+DERM_791418,206,0,train,,student_dermoscopy_segmentation_dataset_v1_1024_separated/not pigment/train/DERM_791418.jpg,masks/negative/DERM_791418.png
+DERM_817933,128,0,train,,student_dermoscopy_segmentation_dataset_v1_1024_separated/not pigment/train/DERM_817933.jpg,masks/negative/DERM_817933.png
+DERM_833142,235,0,train,,student_dermoscopy_segmentation_dataset_v1_1024_separated/not pigment/train/DERM_833142.jpg,masks/negative/DERM_833142.png
+DERM_862013,508,0,train,,student_dermoscopy_segmentation_dataset_v1_1024_separated/not pigment/train/DERM_862013.jpg,masks/negative/DERM_862013.png
+DERM_882308,186,0,train,,student_dermoscopy_segmentation_dataset_v1_1024_separated/not pigment/train/DERM_882308.jpg,masks/negative/DERM_882308.png
+DERM_918359,115,0,train,,student_dermoscopy_segmentation_dataset_v1_1024_separated/not pigment/train/DERM_918359.jpg,masks/negative/DERM_918359.png
+DERM_932333,522,0,train,,student_dermoscopy_segmentation_dataset_v1_1024_separated/not pigment/train/DERM_932333.jpg,masks/negative/DERM_932333.png
+DERM_949207,442,0,train,,student_dermoscopy_segmentation_dataset_v1_1024_separated/not pigment/train/DERM_949207.jpg,masks/negative/DERM_949207.png
+ISIC_0014589_downsampled,645,0,train,,student_dermoscopy_segmentation_dataset_v1_1024_separated/not pigment/train/ISIC_0014589_downsampled.jpg,masks/negative/ISIC_0014589_downsampled.png
+ISIC_0015284_downsampled,660,0,train,,student_dermoscopy_segmentation_dataset_v1_1024_separated/not pigment/train/ISIC_0015284_downsampled.jpg,masks/negative/ISIC_0015284_downsampled.png
+ISIC_0024946,690,0,train,,student_dermoscopy_segmentation_dataset_v1_1024_separated/not pigment/train/ISIC_0024946.jpg,masks/negative/ISIC_0024946.png
+ISIC_0025182,705,0,train,,student_dermoscopy_segmentation_dataset_v1_1024_separated/not pigment/train/ISIC_0025182.jpg,masks/negative/ISIC_0025182.png
+ISIC_0025948,743,0,train,,student_dermoscopy_segmentation_dataset_v1_1024_separated/not pigment/train/ISIC_0025948.jpg,masks/negative/ISIC_0025948.png
+ISIC_0026132,809,0,train,,student_dermoscopy_segmentation_dataset_v1_1024_separated/not pigment/train/ISIC_0026132.jpg,masks/negative/ISIC_0026132.png
+ISIC_0028381,845,0,train,,student_dermoscopy_segmentation_dataset_v1_1024_separated/not pigment/train/ISIC_0028381.jpg,masks/negative/ISIC_0028381.png
+ISIC_0029362,836,0,train,,student_dermoscopy_segmentation_dataset_v1_1024_separated/not pigment/train/ISIC_0029362.jpg,masks/negative/ISIC_0029362.png
+ISIC_0029820,895,0,train,,student_dermoscopy_segmentation_dataset_v1_1024_separated/not pigment/train/ISIC_0029820.jpg,masks/negative/ISIC_0029820.png
+ISIC_0030352,914,0,train,,student_dermoscopy_segmentation_dataset_v1_1024_separated/not pigment/train/ISIC_0030352.jpg,masks/negative/ISIC_0030352.png
+ISIC_0030767,929,0,train,,student_dermoscopy_segmentation_dataset_v1_1024_separated/not pigment/train/ISIC_0030767.jpg,masks/negative/ISIC_0030767.png
+ISIC_0031738,970,0,train,,student_dermoscopy_segmentation_dataset_v1_1024_separated/not pigment/train/ISIC_0031738.jpg,masks/negative/ISIC_0031738.png
+ISIC_0032685,1010,0,train,,student_dermoscopy_segmentation_dataset_v1_1024_separated/not pigment/train/ISIC_0032685.jpg,masks/negative/ISIC_0032685.png
+ISIC_0033000,1022,0,train,,student_dermoscopy_segmentation_dataset_v1_1024_separated/not pigment/train/ISIC_0033000.jpg,masks/negative/ISIC_0033000.png
+ISIC_0033410,1043,0,train,,student_dermoscopy_segmentation_dataset_v1_1024_separated/not pigment/train/ISIC_0033410.jpg,masks/negative/ISIC_0033410.png
+ISIC_0033570,1051,0,train,,student_dermoscopy_segmentation_dataset_v1_1024_separated/not pigment/train/ISIC_0033570.jpg,masks/negative/ISIC_0033570.png
+ISIC_0034140,1073,0,train,,student_dermoscopy_segmentation_dataset_v1_1024_separated/not pigment/train/ISIC_0034140.jpg,masks/negative/ISIC_0034140.png
+ISIC_0053672,1185,0,train,,student_dermoscopy_segmentation_dataset_v1_1024_separated/not pigment/train/ISIC_0053672.jpg,masks/negative/ISIC_0053672.png
+ISIC_0054641,1084,0,train,,student_dermoscopy_segmentation_dataset_v1_1024_separated/not pigment/train/ISIC_0054641.jpg,masks/negative/ISIC_0054641.png
+ISIC_0055064,1183,0,train,,student_dermoscopy_segmentation_dataset_v1_1024_separated/not pigment/train/ISIC_0055064.jpg,masks/negative/ISIC_0055064.png
+ISIC_0055096,1185,0,train,,student_dermoscopy_segmentation_dataset_v1_1024_separated/not pigment/train/ISIC_0055096.jpg,masks/negative/ISIC_0055096.png
+ISIC_0055815,1190,0,train,,student_dermoscopy_segmentation_dataset_v1_1024_separated/not pigment/train/ISIC_0055815.jpg,masks/negative/ISIC_0055815.png
+ISIC_0056218,1678,0,train,,student_dermoscopy_segmentation_dataset_v1_1024_separated/not pigment/train/ISIC_0056218.jpg,masks/negative/ISIC_0056218.png
+ISIC_0056406,1098,0,train,,student_dermoscopy_segmentation_dataset_v1_1024_separated/not pigment/train/ISIC_0056406.jpg,masks/negative/ISIC_0056406.png
+ISIC_0056665,1274,0,train,,student_dermoscopy_segmentation_dataset_v1_1024_separated/not pigment/train/ISIC_0056665.jpg,masks/negative/ISIC_0056665.png
+ISIC_0056694,1275,0,train,,student_dermoscopy_segmentation_dataset_v1_1024_separated/not pigment/train/ISIC_0056694.jpg,masks/negative/ISIC_0056694.png
+ISIC_0056913,1287,0,train,,student_dermoscopy_segmentation_dataset_v1_1024_separated/not pigment/train/ISIC_0056913.jpg,masks/negative/ISIC_0056913.png
+ISIC_0057572,1328,0,train,,student_dermoscopy_segmentation_dataset_v1_1024_separated/not pigment/train/ISIC_0057572.jpg,masks/negative/ISIC_0057572.png
+ISIC_0057853,1344,0,train,,student_dermoscopy_segmentation_dataset_v1_1024_separated/not pigment/train/ISIC_0057853.jpg,masks/negative/ISIC_0057853.png
+ISIC_0058500,1373,0,train,,student_dermoscopy_segmentation_dataset_v1_1024_separated/not pigment/train/ISIC_0058500.jpg,masks/negative/ISIC_0058500.png
+ISIC_0058508,1375,0,train,,student_dermoscopy_segmentation_dataset_v1_1024_separated/not pigment/train/ISIC_0058508.jpg,masks/negative/ISIC_0058508.png
+ISIC_0058553,1248,0,train,,student_dermoscopy_segmentation_dataset_v1_1024_separated/not pigment/train/ISIC_0058553.jpg,masks/negative/ISIC_0058553.png
+ISIC_0058842,1159,0,train,,student_dermoscopy_segmentation_dataset_v1_1024_separated/not pigment/train/ISIC_0058842.jpg,masks/negative/ISIC_0058842.png
+ISIC_0058949,1401,0,train,,student_dermoscopy_segmentation_dataset_v1_1024_separated/not pigment/train/ISIC_0058949.jpg,masks/negative/ISIC_0058949.png
+ISIC_0059277,1418,0,train,,student_dermoscopy_segmentation_dataset_v1_1024_separated/not pigment/train/ISIC_0059277.jpg,masks/negative/ISIC_0059277.png
+ISIC_0059486,1429,0,train,,student_dermoscopy_segmentation_dataset_v1_1024_separated/not pigment/train/ISIC_0059486.jpg,masks/negative/ISIC_0059486.png
+ISIC_0059952,1189,0,train,,student_dermoscopy_segmentation_dataset_v1_1024_separated/not pigment/train/ISIC_0059952.jpg,masks/negative/ISIC_0059952.png
+ISIC_0060093,1457,0,train,,student_dermoscopy_segmentation_dataset_v1_1024_separated/not pigment/train/ISIC_0060093.jpg,masks/negative/ISIC_0060093.png
+ISIC_0060101,1458,0,train,,student_dermoscopy_segmentation_dataset_v1_1024_separated/not pigment/train/ISIC_0060101.jpg,masks/negative/ISIC_0060101.png
+ISIC_0062138,1086,0,train,,student_dermoscopy_segmentation_dataset_v1_1024_separated/not pigment/train/ISIC_0062138.jpg,masks/negative/ISIC_0062138.png
+ISIC_0062240,1577,0,train,,student_dermoscopy_segmentation_dataset_v1_1024_separated/not pigment/train/ISIC_0062240.jpg,masks/negative/ISIC_0062240.png
+ISIC_0062258,1578,0,train,,student_dermoscopy_segmentation_dataset_v1_1024_separated/not pigment/train/ISIC_0062258.jpg,masks/negative/ISIC_0062258.png
+ISIC_0062423,1173,0,train,,student_dermoscopy_segmentation_dataset_v1_1024_separated/not pigment/train/ISIC_0062423.jpg,masks/negative/ISIC_0062423.png
+ISIC_0062515,1593,0,train,,student_dermoscopy_segmentation_dataset_v1_1024_separated/not pigment/train/ISIC_0062515.jpg,masks/negative/ISIC_0062515.png
+ISIC_0062688,1600,0,train,,student_dermoscopy_segmentation_dataset_v1_1024_separated/not pigment/train/ISIC_0062688.jpg,masks/negative/ISIC_0062688.png
+ISIC_0062752,1604,0,train,,student_dermoscopy_segmentation_dataset_v1_1024_separated/not pigment/train/ISIC_0062752.jpg,masks/negative/ISIC_0062752.png
+ISIC_0063233,1626,0,train,,student_dermoscopy_segmentation_dataset_v1_1024_separated/not pigment/train/ISIC_0063233.jpg,masks/negative/ISIC_0063233.png
+ISIC_0063346,1630,0,train,,student_dermoscopy_segmentation_dataset_v1_1024_separated/not pigment/train/ISIC_0063346.jpg,masks/negative/ISIC_0063346.png
+ISIC_0063851,1530,0,train,,student_dermoscopy_segmentation_dataset_v1_1024_separated/not pigment/train/ISIC_0063851.jpg,masks/negative/ISIC_0063851.png
+ISIC_0063967,1293,0,train,,student_dermoscopy_segmentation_dataset_v1_1024_separated/not pigment/train/ISIC_0063967.jpg,masks/negative/ISIC_0063967.png
+ISIC_0064267,1678,0,train,,student_dermoscopy_segmentation_dataset_v1_1024_separated/not pigment/train/ISIC_0064267.jpg,masks/negative/ISIC_0064267.png
+ISIC_0065343,1290,0,train,,student_dermoscopy_segmentation_dataset_v1_1024_separated/not pigment/train/ISIC_0065343.jpg,masks/negative/ISIC_0065343.png
+ISIC_0065397,1711,0,train,,student_dermoscopy_segmentation_dataset_v1_1024_separated/not pigment/train/ISIC_0065397.jpg,masks/negative/ISIC_0065397.png
+ISIC_0065481,1714,0,train,,student_dermoscopy_segmentation_dataset_v1_1024_separated/not pigment/train/ISIC_0065481.jpg,masks/negative/ISIC_0065481.png
+ISIC_0066301,1420,0,train,,student_dermoscopy_segmentation_dataset_v1_1024_separated/not pigment/train/ISIC_0066301.jpg,masks/negative/ISIC_0066301.png
+ISIC_0066569,1757,0,train,,student_dermoscopy_segmentation_dataset_v1_1024_separated/not pigment/train/ISIC_0066569.jpg,masks/negative/ISIC_0066569.png
+ISIC_0067080,1780,0,train,,student_dermoscopy_segmentation_dataset_v1_1024_separated/not pigment/train/ISIC_0067080.jpg,masks/negative/ISIC_0067080.png
+ISIC_0067281,1678,0,train,,student_dermoscopy_segmentation_dataset_v1_1024_separated/not pigment/train/ISIC_0067281.jpg,masks/negative/ISIC_0067281.png
+ISIC_0068339,1821,0,train,,student_dermoscopy_segmentation_dataset_v1_1024_separated/not pigment/train/ISIC_0068339.jpg,masks/negative/ISIC_0068339.png
+ISIC_0069252,1861,0,train,,student_dermoscopy_segmentation_dataset_v1_1024_separated/not pigment/train/ISIC_0069252.jpg,masks/negative/ISIC_0069252.png
+ISIC_0069266,1514,0,train,,student_dermoscopy_segmentation_dataset_v1_1024_separated/not pigment/train/ISIC_0069266.jpg,masks/negative/ISIC_0069266.png
+ISIC_0069746,1099,0,train,,student_dermoscopy_segmentation_dataset_v1_1024_separated/not pigment/train/ISIC_0069746.jpg,masks/negative/ISIC_0069746.png
+ISIC_0069943,1678,0,train,,student_dermoscopy_segmentation_dataset_v1_1024_separated/not pigment/train/ISIC_0069943.jpg,masks/negative/ISIC_0069943.png
+ISIC_0070364,1147,0,train,,student_dermoscopy_segmentation_dataset_v1_1024_separated/not pigment/train/ISIC_0070364.jpg,masks/negative/ISIC_0070364.png
+ISIC_0070933,1211,0,train,,student_dermoscopy_segmentation_dataset_v1_1024_separated/not pigment/train/ISIC_0070933.jpg,masks/negative/ISIC_0070933.png
+ISIC_0071756,1858,0,train,,student_dermoscopy_segmentation_dataset_v1_1024_separated/not pigment/train/ISIC_0071756.jpg,masks/negative/ISIC_0071756.png
+ISIC_0071817,1837,0,train,,student_dermoscopy_segmentation_dataset_v1_1024_separated/not pigment/train/ISIC_0071817.jpg,masks/negative/ISIC_0071817.png
+ISIC_0072114,1778,0,train,,student_dermoscopy_segmentation_dataset_v1_1024_separated/not pigment/train/ISIC_0072114.jpg,masks/negative/ISIC_0072114.png
+ISIC_0073154,1714,0,train,,student_dermoscopy_segmentation_dataset_v1_1024_separated/not pigment/train/ISIC_0073154.jpg,masks/negative/ISIC_0073154.png
+DERM_308991,112,0,val,,student_dermoscopy_segmentation_dataset_v1_1024_separated/not pigment/val/DERM_308991.jpg,masks/negative/DERM_308991.png
+DERM_324971,261,0,val,,student_dermoscopy_segmentation_dataset_v1_1024_separated/not pigment/val/DERM_324971.jpg,masks/negative/DERM_324971.png
+DERM_368422,10,0,val,,student_dermoscopy_segmentation_dataset_v1_1024_separated/not pigment/val/DERM_368422.jpg,masks/negative/DERM_368422.png
+DERM_499192,183,0,val,,student_dermoscopy_segmentation_dataset_v1_1024_separated/not pigment/val/DERM_499192.jpg,masks/negative/DERM_499192.png
+DERM_634653,22,0,val,,student_dermoscopy_segmentation_dataset_v1_1024_separated/not pigment/val/DERM_634653.jpg,masks/negative/DERM_634653.png
+DERM_661876,20,0,val,,student_dermoscopy_segmentation_dataset_v1_1024_separated/not pigment/val/DERM_661876.jpg,masks/negative/DERM_661876.png
+DERM_781835,387,0,val,,student_dermoscopy_segmentation_dataset_v1_1024_separated/not pigment/val/DERM_781835.jpg,masks/negative/DERM_781835.png
+ISIC_0032220,991,0,val,,student_dermoscopy_segmentation_dataset_v1_1024_separated/not pigment/val/ISIC_0032220.jpg,masks/negative/ISIC_0032220.png
+ISIC_0054133,1132,0,val,,student_dermoscopy_segmentation_dataset_v1_1024_separated/not pigment/val/ISIC_0054133.jpg,masks/negative/ISIC_0054133.png
+ISIC_0054606,1158,0,val,,student_dermoscopy_segmentation_dataset_v1_1024_separated/not pigment/val/ISIC_0054606.jpg,masks/negative/ISIC_0054606.png
+ISIC_0055963,1244,0,val,,student_dermoscopy_segmentation_dataset_v1_1024_separated/not pigment/val/ISIC_0055963.jpg,masks/negative/ISIC_0055963.png
+ISIC_0062708,1602,0,val,,student_dermoscopy_segmentation_dataset_v1_1024_separated/not pigment/val/ISIC_0062708.jpg,masks/negative/ISIC_0062708.png
+ISIC_0064673,1681,0,val,,student_dermoscopy_segmentation_dataset_v1_1024_separated/not pigment/val/ISIC_0064673.jpg,masks/negative/ISIC_0064673.png
+ISIC_0065816,1366,0,val,,student_dermoscopy_segmentation_dataset_v1_1024_separated/not pigment/val/ISIC_0065816.jpg,masks/negative/ISIC_0065816.png
+ISIC_0066997,1736,0,val,,student_dermoscopy_segmentation_dataset_v1_1024_separated/not pigment/val/ISIC_0066997.jpg,masks/negative/ISIC_0066997.png
+ISIC_0067778,1803,0,val,,student_dermoscopy_segmentation_dataset_v1_1024_separated/not pigment/val/ISIC_0067778.jpg,masks/negative/ISIC_0067778.png
+ISIC_0068415,1150,0,val,,student_dermoscopy_segmentation_dataset_v1_1024_separated/not pigment/val/ISIC_0068415.jpg,masks/negative/ISIC_0068415.png
+ISIC_0070350,1366,0,val,,student_dermoscopy_segmentation_dataset_v1_1024_separated/not pigment/val/ISIC_0070350.jpg,masks/negative/ISIC_0070350.png
+DERM_214833,159,1,test,1.0,student_dermoscopy_segmentation_dataset_v1_1024_separated/pigment/test/1/DERM_214833.jpg,masks/positive/DERM_214833.png
+DERM_249861,193,1,test,1.0,student_dermoscopy_segmentation_dataset_v1_1024_separated/pigment/test/1/DERM_249861.jpg,masks/positive/DERM_249861.png
+DERM_335217,271,1,test,1.0,student_dermoscopy_segmentation_dataset_v1_1024_separated/pigment/test/1/DERM_335217.jpg,masks/positive/DERM_335217.png
+DERM_658029,374,1,test,1.0,student_dermoscopy_segmentation_dataset_v1_1024_separated/pigment/test/1/DERM_658029.jpg,masks/positive/DERM_658029.png
+DERM_661490,188,1,test,1.0,student_dermoscopy_segmentation_dataset_v1_1024_separated/pigment/test/1/DERM_661490.jpg,masks/positive/DERM_661490.png
+DERM_702066,141,1,test,2.0,student_dermoscopy_segmentation_dataset_v1_1024_separated/pigment/test/2/DERM_702066.jpg,masks/positive/DERM_702066.png
+DERM_783290,486,1,test,2.0,student_dermoscopy_segmentation_dataset_v1_1024_separated/pigment/test/2/DERM_783290.jpg,masks/positive/DERM_783290.png
+DERM_894390,145,1,test,2.0,student_dermoscopy_segmentation_dataset_v1_1024_separated/pigment/test/2/DERM_894390.jpg,masks/positive/DERM_894390.png
+DERM_951444,157,1,test,2.0,student_dermoscopy_segmentation_dataset_v1_1024_separated/pigment/test/2/DERM_951444.jpg,masks/positive/DERM_951444.png
+DERM_995050,307,1,test,3.0,student_dermoscopy_segmentation_dataset_v1_1024_separated/pigment/test/3/DERM_995050.jpg,masks/positive/DERM_995050.png
+ISIC_0000466,560,1,test,3.0,student_dermoscopy_segmentation_dataset_v1_1024_separated/pigment/test/3/ISIC_0000466.jpg,masks/positive/ISIC_0000466.png
+ISIC_0013617_downsampled,619,1,test,3.0,student_dermoscopy_segmentation_dataset_v1_1024_separated/pigment/test/3/ISIC_0013617_downsampled.jpg,masks/positive/ISIC_0013617_downsampled.png
+ISIC_0024925,689,1,test,3.0,student_dermoscopy_segmentation_dataset_v1_1024_separated/pigment/test/3/ISIC_0024925.jpg,masks/positive/ISIC_0024925.png
+ISIC_0026545,765,1,test,3.0,student_dermoscopy_segmentation_dataset_v1_1024_separated/pigment/test/3/ISIC_0026545.jpg,masks/positive/ISIC_0026545.png
+ISIC_0032450,741,1,test,3.0,student_dermoscopy_segmentation_dataset_v1_1024_separated/pigment/test/3/ISIC_0032450.jpg,masks/positive/ISIC_0032450.png
+ISIC_0066564,1755,1,test,3.0,student_dermoscopy_segmentation_dataset_v1_1024_separated/pigment/test/3/ISIC_0066564.jpg,masks/positive/ISIC_0066564.png
+DERM_147123,63,1,train,1.0,student_dermoscopy_segmentation_dataset_v1_1024_separated/pigment/train/1/DERM_147123.jpg,masks/positive/DERM_147123.png
+DERM_176012,104,1,train,1.0,student_dermoscopy_segmentation_dataset_v1_1024_separated/pigment/train/1/DERM_176012.jpg,masks/positive/DERM_176012.png
+DERM_182498,110,1,train,1.0,student_dermoscopy_segmentation_dataset_v1_1024_separated/pigment/train/1/DERM_182498.jpg,masks/positive/DERM_182498.png
+DERM_200671,133,1,train,1.0,student_dermoscopy_segmentation_dataset_v1_1024_separated/pigment/train/1/DERM_200671.jpg,masks/positive/DERM_200671.png
+DERM_224968,152,1,train,1.0,student_dermoscopy_segmentation_dataset_v1_1024_separated/pigment/train/1/DERM_224968.jpg,masks/positive/DERM_224968.png
+DERM_234211,178,1,train,1.0,student_dermoscopy_segmentation_dataset_v1_1024_separated/pigment/train/1/DERM_234211.jpg,masks/positive/DERM_234211.png
+DERM_242134,178,1,train,1.0,student_dermoscopy_segmentation_dataset_v1_1024_separated/pigment/train/1/DERM_242134.jpg,masks/positive/DERM_242134.png
+DERM_247019,192,1,train,1.0,student_dermoscopy_segmentation_dataset_v1_1024_separated/pigment/train/1/DERM_247019.jpg,masks/positive/DERM_247019.png
+DERM_250097,63,1,train,1.0,student_dermoscopy_segmentation_dataset_v1_1024_separated/pigment/train/1/DERM_250097.jpg,masks/positive/DERM_250097.png
+DERM_254254,201,1,train,1.0,student_dermoscopy_segmentation_dataset_v1_1024_separated/pigment/train/1/DERM_254254.jpg,masks/positive/DERM_254254.png
+DERM_262908,211,1,train,1.0,student_dermoscopy_segmentation_dataset_v1_1024_separated/pigment/train/1/DERM_262908.jpg,masks/positive/DERM_262908.png
+DERM_269979,218,1,train,1.0,student_dermoscopy_segmentation_dataset_v1_1024_separated/pigment/train/1/DERM_269979.jpg,masks/positive/DERM_269979.png
+DERM_273518,221,1,train,1.0,student_dermoscopy_segmentation_dataset_v1_1024_separated/pigment/train/1/DERM_273518.jpg,masks/positive/DERM_273518.png
+DERM_279432,300,1,train,1.0,student_dermoscopy_segmentation_dataset_v1_1024_separated/pigment/train/1/DERM_279432.jpg,masks/positive/DERM_279432.png
+DERM_340483,98,1,train,1.0,student_dermoscopy_segmentation_dataset_v1_1024_separated/pigment/train/1/DERM_340483.jpg,masks/positive/DERM_340483.png
+DERM_341918,275,1,train,1.0,student_dermoscopy_segmentation_dataset_v1_1024_separated/pigment/train/1/DERM_341918.jpg,masks/positive/DERM_341918.png
+DERM_359415,300,1,train,1.0,student_dermoscopy_segmentation_dataset_v1_1024_separated/pigment/train/1/DERM_359415.jpg,masks/positive/DERM_359415.png
+DERM_367273,34,1,train,1.0,student_dermoscopy_segmentation_dataset_v1_1024_separated/pigment/train/1/DERM_367273.jpg,masks/positive/DERM_367273.png
+DERM_380045,25,1,train,1.0,student_dermoscopy_segmentation_dataset_v1_1024_separated/pigment/train/1/DERM_380045.jpg,masks/positive/DERM_380045.png
+DERM_382083,203,1,train,1.0,student_dermoscopy_segmentation_dataset_v1_1024_separated/pigment/train/1/DERM_382083.jpg,masks/positive/DERM_382083.png
+DERM_386675,305,1,train,1.0,student_dermoscopy_segmentation_dataset_v1_1024_separated/pigment/train/1/DERM_386675.jpg,masks/positive/DERM_386675.png
+DERM_387482,306,1,train,1.0,student_dermoscopy_segmentation_dataset_v1_1024_separated/pigment/train/1/DERM_387482.jpg,masks/positive/DERM_387482.png
+DERM_404014,317,1,train,1.0,student_dermoscopy_segmentation_dataset_v1_1024_separated/pigment/train/1/DERM_404014.jpg,masks/positive/DERM_404014.png
+DERM_407839,152,1,train,1.0,student_dermoscopy_segmentation_dataset_v1_1024_separated/pigment/train/1/DERM_407839.jpg,masks/positive/DERM_407839.png
+DERM_410788,318,1,train,1.0,student_dermoscopy_segmentation_dataset_v1_1024_separated/pigment/train/1/DERM_410788.jpg,masks/positive/DERM_410788.png
+DERM_426693,0,1,train,1.0,student_dermoscopy_segmentation_dataset_v1_1024_separated/pigment/train/1/DERM_426693.jpg,masks/positive/DERM_426693.png
+DERM_439754,152,1,train,1.0,student_dermoscopy_segmentation_dataset_v1_1024_separated/pigment/train/1/DERM_439754.jpg,masks/positive/DERM_439754.png
+DERM_461896,340,1,train,1.0,student_dermoscopy_segmentation_dataset_v1_1024_separated/pigment/train/1/DERM_461896.jpg,masks/positive/DERM_461896.png
+DERM_475918,149,1,train,1.0,student_dermoscopy_segmentation_dataset_v1_1024_separated/pigment/train/1/DERM_475918.jpg,masks/positive/DERM_475918.png
+DERM_495667,361,1,train,1.0,student_dermoscopy_segmentation_dataset_v1_1024_separated/pigment/train/1/DERM_495667.jpg,masks/positive/DERM_495667.png
+DERM_508370,367,1,train,2.0,student_dermoscopy_segmentation_dataset_v1_1024_separated/pigment/train/2/DERM_508370.jpg,masks/positive/DERM_508370.png
+DERM_511990,369,1,train,2.0,student_dermoscopy_segmentation_dataset_v1_1024_separated/pigment/train/2/DERM_511990.jpg,masks/positive/DERM_511990.png
+DERM_519637,373,1,train,2.0,student_dermoscopy_segmentation_dataset_v1_1024_separated/pigment/train/2/DERM_519637.jpg,masks/positive/DERM_519637.png
+DERM_535729,381,1,train,2.0,student_dermoscopy_segmentation_dataset_v1_1024_separated/pigment/train/2/DERM_535729.jpg,masks/positive/DERM_535729.png
+DERM_536154,383,1,train,2.0,student_dermoscopy_segmentation_dataset_v1_1024_separated/pigment/train/2/DERM_536154.jpg,masks/positive/DERM_536154.png
+DERM_553498,390,1,train,2.0,student_dermoscopy_segmentation_dataset_v1_1024_separated/pigment/train/2/DERM_553498.jpg,masks/positive/DERM_553498.png
+DERM_553986,285,1,train,2.0,student_dermoscopy_segmentation_dataset_v1_1024_separated/pigment/train/2/DERM_553986.jpg,masks/positive/DERM_553986.png
+DERM_555806,43,1,train,2.0,student_dermoscopy_segmentation_dataset_v1_1024_separated/pigment/train/2/DERM_555806.jpg,masks/positive/DERM_555806.png
+DERM_580174,305,1,train,2.0,student_dermoscopy_segmentation_dataset_v1_1024_separated/pigment/train/2/DERM_580174.jpg,masks/positive/DERM_580174.png
+DERM_590919,281,1,train,2.0,student_dermoscopy_segmentation_dataset_v1_1024_separated/pigment/train/2/DERM_590919.jpg,masks/positive/DERM_590919.png
+DERM_599493,35,1,train,2.0,student_dermoscopy_segmentation_dataset_v1_1024_separated/pigment/train/2/DERM_599493.jpg,masks/positive/DERM_599493.png
+DERM_602554,48,1,train,2.0,student_dermoscopy_segmentation_dataset_v1_1024_separated/pigment/train/2/DERM_602554.jpg,masks/positive/DERM_602554.png
+DERM_616866,152,1,train,2.0,student_dermoscopy_segmentation_dataset_v1_1024_separated/pigment/train/2/DERM_616866.jpg,masks/positive/DERM_616866.png
+DERM_661176,88,1,train,2.0,student_dermoscopy_segmentation_dataset_v1_1024_separated/pigment/train/2/DERM_661176.jpg,masks/positive/DERM_661176.png
+DERM_671740,203,1,train,2.0,student_dermoscopy_segmentation_dataset_v1_1024_separated/pigment/train/2/DERM_671740.jpg,masks/positive/DERM_671740.png
+DERM_671935,18,1,train,2.0,student_dermoscopy_segmentation_dataset_v1_1024_separated/pigment/train/2/DERM_671935.jpg,masks/positive/DERM_671935.png
+DERM_688054,454,1,train,2.0,student_dermoscopy_segmentation_dataset_v1_1024_separated/pigment/train/2/DERM_688054.jpg,masks/positive/DERM_688054.png
+DERM_702214,158,1,train,2.0,student_dermoscopy_segmentation_dataset_v1_1024_separated/pigment/train/2/DERM_702214.jpg,masks/positive/DERM_702214.png
+DERM_719459,393,1,train,2.0,student_dermoscopy_segmentation_dataset_v1_1024_separated/pigment/train/2/DERM_719459.jpg,masks/positive/DERM_719459.png
+DERM_720643,168,1,train,2.0,student_dermoscopy_segmentation_dataset_v1_1024_separated/pigment/train/2/DERM_720643.jpg,masks/positive/DERM_720643.png
+DERM_728281,426,1,train,2.0,student_dermoscopy_segmentation_dataset_v1_1024_separated/pigment/train/2/DERM_728281.jpg,masks/positive/DERM_728281.png
+DERM_730183,467,1,train,2.0,student_dermoscopy_segmentation_dataset_v1_1024_separated/pigment/train/2/DERM_730183.jpg,masks/positive/DERM_730183.png
+DERM_746513,337,1,train,2.0,student_dermoscopy_segmentation_dataset_v1_1024_separated/pigment/train/2/DERM_746513.jpg,masks/positive/DERM_746513.png
+DERM_752081,217,1,train,2.0,student_dermoscopy_segmentation_dataset_v1_1024_separated/pigment/train/2/DERM_752081.jpg,masks/positive/DERM_752081.png
+DERM_778762,427,1,train,2.0,student_dermoscopy_segmentation_dataset_v1_1024_separated/pigment/train/2/DERM_778762.jpg,masks/positive/DERM_778762.png
+DERM_788800,361,1,train,2.0,student_dermoscopy_segmentation_dataset_v1_1024_separated/pigment/train/2/DERM_788800.jpg,masks/positive/DERM_788800.png
+DERM_820533,17,1,train,2.0,student_dermoscopy_segmentation_dataset_v1_1024_separated/pigment/train/2/DERM_820533.jpg,masks/positive/DERM_820533.png
+DERM_826770,129,1,train,2.0,student_dermoscopy_segmentation_dataset_v1_1024_separated/pigment/train/2/DERM_826770.jpg,masks/positive/DERM_826770.png
+DERM_831113,34,1,train,2.0,student_dermoscopy_segmentation_dataset_v1_1024_separated/pigment/train/2/DERM_831113.jpg,masks/positive/DERM_831113.png
+DERM_831354,152,1,train,2.0,student_dermoscopy_segmentation_dataset_v1_1024_separated/pigment/train/2/DERM_831354.jpg,masks/positive/DERM_831354.png
+DERM_854674,140,1,train,2.0,student_dermoscopy_segmentation_dataset_v1_1024_separated/pigment/train/2/DERM_854674.jpg,masks/positive/DERM_854674.png
+DERM_859332,235,1,train,2.0,student_dermoscopy_segmentation_dataset_v1_1024_separated/pigment/train/2/DERM_859332.jpg,masks/positive/DERM_859332.png
+DERM_890463,232,1,train,2.0,student_dermoscopy_segmentation_dataset_v1_1024_separated/pigment/train/2/DERM_890463.jpg,masks/positive/DERM_890463.png
+DERM_895218,136,1,train,2.0,student_dermoscopy_segmentation_dataset_v1_1024_separated/pigment/train/2/DERM_895218.jpg,masks/positive/DERM_895218.png
+DERM_908713,327,1,train,2.0,student_dermoscopy_segmentation_dataset_v1_1024_separated/pigment/train/2/DERM_908713.jpg,masks/positive/DERM_908713.png
+DERM_931408,34,1,train,2.0,student_dermoscopy_segmentation_dataset_v1_1024_separated/pigment/train/2/DERM_931408.jpg,masks/positive/DERM_931408.png
+DERM_934509,384,1,train,3.0,student_dermoscopy_segmentation_dataset_v1_1024_separated/pigment/train/3/DERM_934509.jpg,masks/positive/DERM_934509.png
+DERM_934744,6,1,train,3.0,student_dermoscopy_segmentation_dataset_v1_1024_separated/pigment/train/3/DERM_934744.jpg,masks/positive/DERM_934744.png
+DERM_968754,295,1,train,3.0,student_dermoscopy_segmentation_dataset_v1_1024_separated/pigment/train/3/DERM_968754.jpg,masks/positive/DERM_968754.png
+DERM_969561,532,1,train,3.0,student_dermoscopy_segmentation_dataset_v1_1024_separated/pigment/train/3/DERM_969561.jpg,masks/positive/DERM_969561.png
+ISIC_0000463_downsampled,559,1,train,3.0,student_dermoscopy_segmentation_dataset_v1_1024_separated/pigment/train/3/ISIC_0000463_downsampled.jpg,masks/positive/ISIC_0000463_downsampled.png
+ISIC_0009993,571,1,train,3.0,student_dermoscopy_segmentation_dataset_v1_1024_separated/pigment/train/3/ISIC_0009993.jpg,masks/positive/ISIC_0009993.png
+ISIC_0013491_downsampled,611,1,train,3.0,student_dermoscopy_segmentation_dataset_v1_1024_separated/pigment/train/3/ISIC_0013491_downsampled.jpg,masks/positive/ISIC_0013491_downsampled.png
+ISIC_0025941,742,1,train,3.0,student_dermoscopy_segmentation_dataset_v1_1024_separated/pigment/train/3/ISIC_0025941.jpg,masks/positive/ISIC_0025941.png
+ISIC_0026083,746,1,train,3.0,student_dermoscopy_segmentation_dataset_v1_1024_separated/pigment/train/3/ISIC_0026083.jpg,masks/positive/ISIC_0026083.png
+ISIC_0027263,796,1,train,3.0,student_dermoscopy_segmentation_dataset_v1_1024_separated/pigment/train/3/ISIC_0027263.jpg,masks/positive/ISIC_0027263.png
+ISIC_0031034,944,1,train,3.0,student_dermoscopy_segmentation_dataset_v1_1024_separated/pigment/train/3/ISIC_0031034.jpg,masks/positive/ISIC_0031034.png
+ISIC_0031659,690,1,train,3.0,student_dermoscopy_segmentation_dataset_v1_1024_separated/pigment/train/3/ISIC_0031659.jpg,masks/positive/ISIC_0031659.png
+ISIC_0031852,976,1,train,3.0,student_dermoscopy_segmentation_dataset_v1_1024_separated/pigment/train/3/ISIC_0031852.jpg,masks/positive/ISIC_0031852.png
+ISIC_0033029,1025,1,train,3.0,student_dermoscopy_segmentation_dataset_v1_1024_separated/pigment/train/3/ISIC_0033029.jpg,masks/positive/ISIC_0033029.png
+ISIC_0033586,1017,1,train,3.0,student_dermoscopy_segmentation_dataset_v1_1024_separated/pigment/train/3/ISIC_0033586.jpg,masks/positive/ISIC_0033586.png
+ISIC_0033802,1017,1,train,3.0,student_dermoscopy_segmentation_dataset_v1_1024_separated/pigment/train/3/ISIC_0033802.jpg,masks/positive/ISIC_0033802.png
+ISIC_0034141,1074,1,train,3.0,student_dermoscopy_segmentation_dataset_v1_1024_separated/pigment/train/3/ISIC_0034141.jpg,masks/positive/ISIC_0034141.png
+ISIC_0054110,1128,1,train,3.0,student_dermoscopy_segmentation_dataset_v1_1024_separated/pigment/train/3/ISIC_0054110.jpg,masks/positive/ISIC_0054110.png
+ISIC_0054167,1137,1,train,3.0,student_dermoscopy_segmentation_dataset_v1_1024_separated/pigment/train/3/ISIC_0054167.jpg,masks/positive/ISIC_0054167.png
+ISIC_0055161,1193,1,train,3.0,student_dermoscopy_segmentation_dataset_v1_1024_separated/pigment/train/3/ISIC_0055161.jpg,masks/positive/ISIC_0055161.png
+ISIC_0056364,1265,1,train,3.0,student_dermoscopy_segmentation_dataset_v1_1024_separated/pigment/train/3/ISIC_0056364.jpg,masks/positive/ISIC_0056364.png
+ISIC_0058591,1378,1,train,3.0,student_dermoscopy_segmentation_dataset_v1_1024_separated/pigment/train/3/ISIC_0058591.jpg,masks/positive/ISIC_0058591.png
+ISIC_0058658,1161,1,train,3.0,student_dermoscopy_segmentation_dataset_v1_1024_separated/pigment/train/3/ISIC_0058658.jpg,masks/positive/ISIC_0058658.png
+ISIC_0060114,1437,1,train,3.0,student_dermoscopy_segmentation_dataset_v1_1024_separated/pigment/train/3/ISIC_0060114.jpg,masks/positive/ISIC_0060114.png
+ISIC_0060238,1464,1,train,3.0,student_dermoscopy_segmentation_dataset_v1_1024_separated/pigment/train/3/ISIC_0060238.jpg,masks/positive/ISIC_0060238.png
+ISIC_0060764,1492,1,train,3.0,student_dermoscopy_segmentation_dataset_v1_1024_separated/pigment/train/3/ISIC_0060764.jpg,masks/positive/ISIC_0060764.png
+ISIC_0061131,1524,1,train,3.0,student_dermoscopy_segmentation_dataset_v1_1024_separated/pigment/train/3/ISIC_0061131.jpg,masks/positive/ISIC_0061131.png
+ISIC_0061629,1552,1,train,3.0,student_dermoscopy_segmentation_dataset_v1_1024_separated/pigment/train/3/ISIC_0061629.jpg,masks/positive/ISIC_0061629.png
+ISIC_0064129,1430,1,train,3.0,student_dermoscopy_segmentation_dataset_v1_1024_separated/pigment/train/3/ISIC_0064129.jpg,masks/positive/ISIC_0064129.png
+ISIC_0064784,1338,1,train,3.0,student_dermoscopy_segmentation_dataset_v1_1024_separated/pigment/train/3/ISIC_0064784.jpg,masks/positive/ISIC_0064784.png
+ISIC_0067653,1357,1,train,3.0,student_dermoscopy_segmentation_dataset_v1_1024_separated/pigment/train/3/ISIC_0067653.jpg,masks/positive/ISIC_0067653.png
+ISIC_0068617,1833,1,train,3.0,student_dermoscopy_segmentation_dataset_v1_1024_separated/pigment/train/3/ISIC_0068617.jpg,masks/positive/ISIC_0068617.png
+ISIC_0069291,1866,1,train,3.0,student_dermoscopy_segmentation_dataset_v1_1024_separated/pigment/train/3/ISIC_0069291.jpg,masks/positive/ISIC_0069291.png
+ISIC_0070503,1916,1,train,3.0,student_dermoscopy_segmentation_dataset_v1_1024_separated/pigment/train/3/ISIC_0070503.jpg,masks/positive/ISIC_0070503.png
+ISIC_0071346,1939,1,train,3.0,student_dermoscopy_segmentation_dataset_v1_1024_separated/pigment/train/3/ISIC_0071346.jpg,masks/positive/ISIC_0071346.png
+ISIC_0072358,1513,1,train,3.0,student_dermoscopy_segmentation_dataset_v1_1024_separated/pigment/train/3/ISIC_0072358.jpg,masks/positive/ISIC_0072358.png
+ISIC_0072694,2000,1,train,3.0,student_dermoscopy_segmentation_dataset_v1_1024_separated/pigment/train/3/ISIC_0072694.jpg,masks/positive/ISIC_0072694.png
+DERM_184540,90,1,val,1.0,student_dermoscopy_segmentation_dataset_v1_1024_separated/pigment/val/1/DERM_184540.jpg,masks/positive/DERM_184540.png
+DERM_195022,125,1,val,1.0,student_dermoscopy_segmentation_dataset_v1_1024_separated/pigment/val/1/DERM_195022.jpg,masks/positive/DERM_195022.png
+DERM_326642,97,1,val,1.0,student_dermoscopy_segmentation_dataset_v1_1024_separated/pigment/val/1/DERM_326642.jpg,masks/positive/DERM_326642.png
+DERM_440781,131,1,val,1.0,student_dermoscopy_segmentation_dataset_v1_1024_separated/pigment/val/1/DERM_440781.jpg,masks/positive/DERM_440781.png
+DERM_460518,226,1,val,1.0,student_dermoscopy_segmentation_dataset_v1_1024_separated/pigment/val/1/DERM_460518.jpg,masks/positive/DERM_460518.png
+DERM_500695,364,1,val,2.0,student_dermoscopy_segmentation_dataset_v1_1024_separated/pigment/val/2/DERM_500695.jpg,masks/positive/DERM_500695.png
+DERM_677098,190,1,val,2.0,student_dermoscopy_segmentation_dataset_v1_1024_separated/pigment/val/2/DERM_677098.jpg,masks/positive/DERM_677098.png
+DERM_686391,164,1,val,2.0,student_dermoscopy_segmentation_dataset_v1_1024_separated/pigment/val/2/DERM_686391.jpg,masks/positive/DERM_686391.png
+DERM_870739,457,1,val,2.0,student_dermoscopy_segmentation_dataset_v1_1024_separated/pigment/val/2/DERM_870739.jpg,masks/positive/DERM_870739.png
+ISIC_0011099,589,1,val,2.0,student_dermoscopy_segmentation_dataset_v1_1024_separated/pigment/val/2/ISIC_0011099.jpg,masks/positive/ISIC_0011099.png
+ISIC_0032040,985,1,val,2.0,student_dermoscopy_segmentation_dataset_v1_1024_separated/pigment/val/2/ISIC_0032040.jpg,masks/positive/ISIC_0032040.png
+ISIC_0060233,1463,1,val,3.0,student_dermoscopy_segmentation_dataset_v1_1024_separated/pigment/val/3/ISIC_0060233.jpg,masks/positive/ISIC_0060233.png
+ISIC_0065918,1180,1,val,3.0,student_dermoscopy_segmentation_dataset_v1_1024_separated/pigment/val/3/ISIC_0065918.jpg,masks/positive/ISIC_0065918.png
+ISIC_0067511,1463,1,val,3.0,student_dermoscopy_segmentation_dataset_v1_1024_separated/pigment/val/3/ISIC_0067511.jpg,masks/positive/ISIC_0067511.png
+ISIC_0069918,1170,1,val,3.0,student_dermoscopy_segmentation_dataset_v1_1024_separated/pigment/val/3/ISIC_0069918.jpg,masks/positive/ISIC_0069918.png
+ISIC_0072868,1976,1,val,3.0,student_dermoscopy_segmentation_dataset_v1_1024_separated/pigment/val/3/ISIC_0072868.jpg,masks/positive/ISIC_0072868.png

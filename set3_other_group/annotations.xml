@@ -1,0 +1,554 @@
+<?xml version="1.0" encoding="utf-8"?>
+<annotations>
+  <version>1.1</version>
+  <meta>
+    <project>
+      <id>2</id>
+      <name>projectGiri</name>
+      <bugtracker></bugtracker>
+      <created>2026-12-08 19:41:36.181609+00:00</created>
+      <updated>2026-12-10 13:59:26.410376+00:00</updated>
+      <tasks>
+        <task>
+          <id>6</id>
+          <name>testGiri</name>
+          <size>7</size>
+          <mode>annotation</mode>
+          <overlap>0</overlap>
+          <bugtracker></bugtracker>
+          <created>2026-12-08 19:44:46.056333+00:00</created>
+          <updated>2026-12-08 21:54:12.796821+00:00</updated>
+          <subset>Test</subset>
+          <start_frame>0</start_frame>
+          <stop_frame>6</stop_frame>
+          <frame_filter></frame_filter>
+          <segments>
+            <segment>
+              <id>6</id>
+              <start>0</start>
+              <stop>6</stop>
+              <url>http://localhost:8080/api/projects/2/dataset/export/api/jobs/6</url>
+            </segment>
+          </segments>
+          <owner>
+            <username>angela</username>
+            <email>angela.w.med@gmail.com</email>
+          </owner>
+          <assignee></assignee>
+        </task>
+        <task>
+          <id>4</id>
+          <name>trangiri</name>
+          <size>38</size>
+          <mode>annotation</mode>
+          <overlap>0</overlap>
+          <bugtracker></bugtracker>
+          <created>2026-12-08 19:42:32.477023+00:00</created>
+          <updated>2026-12-10 13:59:26.408790+00:00</updated>
+          <subset>Train</subset>
+          <start_frame>0</start_frame>
+          <stop_frame>37</stop_frame>
+          <frame_filter></frame_filter>
+          <segments>
+            <segment>
+              <id>4</id>
+              <start>0</start>
+              <stop>37</stop>
+              <url>http://localhost:8080/api/projects/2/dataset/export/api/jobs/4</url>
+            </segment>
+          </segments>
+          <owner>
+            <username>angela</username>
+            <email>angela.w.med@gmail.com</email>
+          </owner>
+          <assignee></assignee>
+        </task>
+        <task>
+          <id>5</id>
+          <name>valGiri</name>
+          <size>5</size>
+          <mode>annotation</mode>
+          <overlap>0</overlap>
+          <bugtracker></bugtracker>
+          <created>2026-12-08 19:43:39.840743+00:00</created>
+          <updated>2026-12-09 23:03:10.141493+00:00</updated>
+          <subset>Validation</subset>
+          <start_frame>0</start_frame>
+          <stop_frame>4</stop_frame>
+          <frame_filter></frame_filter>
+          <segments>
+            <segment>
+              <id>5</id>
+              <start>0</start>
+              <stop>4</stop>
+              <url>http://localhost:8080/api/projects/2/dataset/export/api/jobs/5</url>
+            </segment>
+          </segments>
+          <owner>
+            <username>angela</username>
+            <email>angela.w.med@gmail.com</email>
+          </owner>
+          <assignee></assignee>
+        </task>
+      </tasks>
+      <subsets>Validation
+Train
+Test</subsets>
+      <owner>
+        <username>angela</username>
+        <email>angela.w.med@gmail.com</email>
+      </owner>
+      <assignee></assignee>
+      <labels>
+        <label>
+          <name>pigment_network</name>
+          <color>#fe2bea</color>
+          <type>any</type>
+          <attributes>
+          </attributes>
+        </label>
+      </labels>
+    </project>
+    <dumped>2026-12-11 23:26:48.136709+00:00</dumped>
+  </meta>
+  <image id="0" name="DERM_995050.jpg" subset="Test" task_id="6" width="1024" height="1024">
+    <polygon label="pigment_network" source="manual" occluded="0" points="693.70,434.00;638.30,474.90;632.90,502.40;582.50,542.16;542.01,537.58;505.35,510.85;494.65,469.60;546.60,416.10;600.10,400.10;656.60,397.70" z_order="0">
+    </polygon>
+    <polygon label="pigment_network" source="manual" occluded="0" points="524.02,308.83;574.59,275.34;615.60,258.94;664.12,248.69;626.53,228.19;592.36,227.50;579.38,242.54;525.40,235.70;509.67,247.32;510.36,279.44" z_order="0">
+    </polygon>
+    <polygon label="pigment_network" source="manual" occluded="0" points="659.33,274.66;684.62,284.22;707.85,301.99;709.22,330.01;719.47,357.35;710.59,362.81;670.27,345.73;684.60,315.70;658.65,298.57;647.03,281.49" z_order="0">
+    </polygon>
+    <polygon label="pigment_network" source="manual" occluded="0" points="466.15,538.16;462.27,575.65;443.52,584.70;398.28,580.17;398.92,563.37;376.94,560.14;397.00,545.30;407.33,517.47;435.12,543.33;453.22,542.04" z_order="0">
+    </polygon>
+    <polygon label="pigment_network" source="manual" occluded="0" points="360.14,385.61;398.92,372.68;429.95,351.35;427.36,328.72;410.56,313.21;398.28,322.26;382.12,316.44;353.67,319.67;330.40,329.40;349.80,361.00" z_order="0">
+    </polygon>
+  </image>
+  <image id="1" name="ISIC_0000466.jpg" subset="Test" task_id="6" width="1024" height="1024">
+    <polygon label="pigment_network" source="manual" occluded="0" points="280.83,604.30;329.49,623.92;343.62,621.57;361.67,673.37;359.32,692.99;336.56,718.90;292.60,731.46;257.28,712.62;228.24,680.44;248.64,624.71" z_order="0">
+    </polygon>
+    <polygon label="pigment_network" source="manual" occluded="0" points="731.79,414.86;766.73,389.12;770.40,328.44;785.12,303.61;806.26,273.27;683.98,146.39;627.89,184.09;592.04,249.37;663.75,305.45;672.95,416.70" z_order="0">
+    </polygon>
+  </image>
+  <image id="2" name="ISIC_0013617_downsampled.jpg" subset="Test" task_id="6" width="1024" height="1024">
+    <polygon label="pigment_network" source="manual" occluded="0" points="327.19,680.05;357.05,701.37;349.23,719.85;338.56,732.65;319.37,741.18;306.58,726.96;304.45,714.17;293.07,704.22;291.65,685.02;313.69,680.05" z_order="0">
+    </polygon>
+    <polygon label="pigment_network" source="manual" occluded="0" points="721.46,472.67;743.37,489.53;778.77,492.90;791.41,507.23;777.92,525.77;798.99,530.82;805.73,564.53;788.04,581.39;804.05,591.50;791.41,630.27;683.53,691.79;574.82,722.97;502.34,724.66;486.32,736.46;497.28,776.91;431.54,797.14;321.98,784.50;311.87,760.90;343.90,749.94;455.14,692.64;570.60,658.10;690.30,630.30;759.40,562.00;686.90,511.40;699.50,484.50" z_order="0">
+    </polygon>
+  </image>
+  <image id="3" name="ISIC_0024925.jpg" subset="Test" task_id="6" width="1024" height="1024">
+    <polygon label="pigment_network" source="manual" occluded="0" points="469.09,276.89;415.12,308.23;367.25,313.45;328.08,307.36;303.70,300.40;293.26,275.15;323.72,274.28;394.23,274.28;420.30,276.00;442.11,272.54" z_order="0">
+    </polygon>
+    <polygon label="pigment_network" source="manual" occluded="0" points="741.50,615.50;830.30,665.10;891.26,682.53;873.85,630.30;936.52,616.37;960.90,666.86;973.95,681.66;966.12,705.16;932.17,739.98;892.10,733.00;866.00,760.90;874.70,793.90;964.40,787.90;968.70,812.20;880.80,809.60;879.10,831.40;894.70,867.10;841.60,868.80;805.10,807.00;778.10,770.40;752.00,769.60;691.90,709.50;696.20,680.70;692.80,662.50;706.70,632.00" z_order="0">
+    </polygon>
+    <polygon label="pigment_network" source="manual" occluded="0" points="308.93,457.95;279.33,530.20;190.54,528.45;153.99,502.34;147.89,468.39;125.26,417.91;112.20,396.15;138.32,407.46;211.44,400.50;261.05,437.93" z_order="0">
+    </polygon>
+    <polygon label="pigment_network" source="manual" occluded="0" points="114.81,499.73;154.86,514.53;184.45,558.92;195.77,627.69;186.19,634.65;166.17,618.98;154.86,582.42;143.54,582.42;110.46,552.83;108.72,522.36" z_order="0">
+    </polygon>
+    <polygon label="pigment_network" source="manual" occluded="0" points="93.92,544.99;147.02,587.65;152.24,627.69;118.30,620.72;107.85,650.32;75.64,639.87;61.72,608.54;53.90,578.90;47.80,566.80;80.00,549.35" z_order="0">
+    </polygon>
+    <polygon label="pigment_network" source="manual" occluded="0" points="244.51,804.39;268.89,845.30;257.57,871.41;256.70,892.31;168.78,894.92;174.01,867.06;161.82,857.49;183.58,836.60;197.51,817.45;229.71,821.80" z_order="0">
+    </polygon>
+  </image>
+  <image id="4" name="ISIC_0026545.jpg" subset="Test" task_id="6" width="1024" height="1024">
+    <polygon label="pigment_network" source="manual" occluded="0" points="890.93,657.06;942.70,695.03;930.96,736.44;968.93,788.90;935.79,853.10;899.21,833.77;886.79,859.31;839.85,800.64;852.27,759.22;856.41,688.12" z_order="0">
+    </polygon>
+    <polygon label="pigment_network" source="manual" occluded="0" points="420.30,348.40;429.60,446.20;455.30,500.70;337.00,653.10;392.56,680.85;400.79,753.92;402.85,830.08;329.78,867.14;283.46,846.55;225.83,853.76;159.96,815.68;131.10,726.10;66.30,678.79;74.53,614.98;166.13,586.16;245.38,588.22;253.61,530.58;207.30,534.70;85.90,463.70;172.30,328.90" z_order="0">
+    </polygon>
+    <polygon label="pigment_network" source="manual" occluded="0" points="734.26,685.99;767.20,671.58;816.60,709.66;808.37,757.01;820.72,769.36;804.25,845.52;752.79,840.38;723.97,811.56;733.23,776.56;704.42,705.55" z_order="0">
+    </polygon>
+    <polygon label="pigment_network" source="manual" occluded="0" points="618.99,789.94;611.79,832.14;625.17,854.79;622.08,868.17;595.32,857.87;584.00,873.31;565.47,857.87;553.12,829.06;561.35,810.53;580.91,777.59" z_order="0">
+    </polygon>
+    <polygon label="pigment_network" source="manual" occluded="0" points="814.54,488.38;892.76,506.91;938.05,450.30;911.29,429.72;934.96,373.11;890.71,363.85;909.23,336.06;847.48,312.38;767.20,331.94;758.96,394.72" z_order="0">
+    </polygon>
+    <polygon label="pigment_network" source="manual" occluded="0" points="758.96,293.86;697.21,303.12;672.51,336.06;621.05,312.38;611.79,265.04;638.55,230.05;670.45,224.90;701.33,208.43;732.20,222.84;736.32,252.69" z_order="0">
+    </polygon>
+    <polygon label="pigment_network" source="manual" occluded="0" points="367.86,247.54;395.65,202.26;438.88,200.20;456.37,184.76;477.99,216.67;515.04,186.82;466.66,151.82;437.85,171.38;384.33,154.91;303.02,209.46" z_order="0">
+    </polygon>
+    <polygon label="pigment_network" source="manual" occluded="0" points="299.93,234.16;276.26,212.55;259.79,219.75;216.56,218.72;189.80,258.86;212.45,301.06;246.41,308.27;273.17,334.00;288.61,302.09;323.60,284.59" z_order="0">
+    </polygon>
+  </image>
+  <image id="5" name="ISIC_0032450.jpg" subset="Test" task_id="6" width="1024" height="1024">
+    <polygon label="pigment_network" source="manual" occluded="0" points="406.41,113.52;335.71,46.48;299.15,48.92;274.77,81.83;244.30,92.80;256.49,139.11;319.87,134.24;360.09,129.36;375.94,152.52;403.97,140.33" z_order="0">
+    </polygon>
+    <polygon label="pigment_network" source="manual" occluded="0" points="84.63,178.12;187.01,195.18;165.08,236.62;152.89,268.31;98.04,280.50;32.22,270.75;11.50,243.93;26.13,231.75;59.04,214.68;57.82,191.52" z_order="0">
+    </polygon>
+    <polygon label="pigment_network" source="manual" occluded="0" points="362.53,1.38;424.69,1.38;417.38,11.14;439.32,24.54;427.13,29.42;407.63,23.32;393.00,20.89;386.90,29.42;373.50,44.04;362.53,23.32" z_order="0">
+    </polygon>
+    <polygon label="pigment_network" source="manual" occluded="0" points="956.97,544.84;1020.18,534.73;1023.97,614.37;977.20,620.69;943.06,657.35;934.21,676.32;778.72,696.54;738.30,624.50;838.13,573.92;907.66,539.78" z_order="0">
+    </polygon>
+  </image>
+  <image id="6" name="ISIC_0066564.jpg" subset="Test" task_id="6" width="1024" height="1024">
+    <polygon label="pigment_network" source="manual" occluded="0" points="226.08,438.31;336.77,474.45;314.18,552.39;405.67,600.96;420.35,721.81;379.69,751.17;153.80,651.78;139.12,617.90;185.40,560.30;156.06,495.91" z_order="0">
+    </polygon>
+    <polygon label="pigment_network" source="manual" occluded="0" points="498.29,608.86;606.72,639.36;703.85,643.88;668.84,560.29;717.40,473.33;793.08,506.08;837.13,691.31;758.06,776.02;633.82,747.79;466.70,741.00" z_order="0">
+    </polygon>
+  </image>
+  <image id="0" name="DERM_934509.jpg" subset="Train" task_id="4" width="1024" height="1024">
+    <polygon label="pigment_network" source="manual" occluded="0" points="580.45,639.24;595.87,677.07;578.35,691.08;515.29,703.70;510.39,712.10;409.49,713.50;405.99,698.79;423.50,685.48;519.50,660.30;569.90,656.80" z_order="0">
+    </polygon>
+    <polygon label="pigment_network" source="manual" occluded="0" points="583.95,443.05;616.88,499.81;631.60,499.11;663.83,539.74;703.77,522.93;719.88,466.87;700.26,451.46;674.34,468.28;668.73,448.66;609.88,408.02" z_order="0">
+    </polygon>
+    <polygon label="pigment_network" source="manual" occluded="0" points="617.59,539.74;695.36,540.44;712.17,558.66;647.71,639.24;625.29,672.17;602.17,669.36;595.16,641.34;607.78,600.00;603.57,576.88;613.38,555.86" z_order="0">
+    </polygon>
+    <polygon label="pigment_network" source="manual" occluded="0" points="491.47,464.07;557.30,466.90;595.87,412.92;593.00,366.70;567.80,349.20;530.00,366.70;469.00,394.70;480.96,427.64;483.06,441.65;485.86,452.86" z_order="0">
+    </polygon>
+    <polygon label="pigment_network" source="manual" occluded="0" points="484.46,459.87;459.94,394.01;393.40,434.60;369.55,482.99;317.71,521.53;312.10,618.20;365.35,600.70;401.78,527.13;436.82,493.50;440.32,474.58" z_order="0">
+    </polygon>
+  </image>
+  <image id="1" name="DERM_934744.jpg" subset="Train" task_id="4" width="1024" height="1024">
+    <polygon label="pigment_network" source="manual" occluded="0" points="720.70,524.48;752.97,552.32;731.46,606.74;690.96,668.75;656.16,667.48;625.15,649.77;663.12,644.70;684.00,609.27;697.29,587.75;713.74,576.36" z_order="0">
+    </polygon>
+    <polygon label="pigment_network" source="manual" occluded="0" points="503.37,545.46;574.68,481.83;663.47,355.29;603.34,340.61;543.22,381.86;504.07,424.50;413.18,423.80;357.25,460.86;364.94,534.97;445.34,565.73" z_order="0">
+    </polygon>
+  </image>
+  <image id="2" name="DERM_968754.jpg" subset="Train" task_id="4" width="1024" height="1024">
+    <polygon label="pigment_network" source="manual" occluded="0" points="528.67,468.86;558.48,457.46;584.79,479.39;579.53,521.48;519.90,623.20;419.10,623.20;539.19,491.66;440.98,374.16;420.81,256.65;308.56,481.14;271.73,522.35;274.36,624.95;326.98,605.66;328.73,618.82;306.81,683.71;340.13,682.83;340.13,751.23;348.90,775.78;391.87,752.98;414.67,768.77;386.61,838.04;397.13,847.69;415.55,830.15;427.82,836.29;427.82,836.29;435.72,874.00;518.15,809.11;547.08,838.04;571.64,826.64;569.01,803.84;624.25,764.38;625.13,727.55;633.02,715.28;664.59,707.38;661.08,688.09;662.84,677.57;674.24,661.78;663.71,640.74;669.85,612.68;693.53,585.49;697.04,547.79;709.31,521.48;698.79,491.66;697.91,453.08;682.10,472.40;684.80,419.70;686.51,379.42;670.73,371.53;685.64,345.22;656.70,314.53;631.27,310.14;603.21,295.23;581.28,282.96;552.35,277.70;537.44,245.25;518.15,240.87;491.84,285.59;461.15,277.70;435.72,251.39;433.96,289.97;436.59,316.28;456.76,291.73;473.42,314.53;494.47,294.36;512.01,329.43;491.84,345.22;477.81,337.33;459.39,319.79;446.24,326.80;444.48,353.11;449.75,369.77;471.67,359.25;468.16,375.91;491.84,361.00;474.30,390.82;484.82,412.74;491.84,430.28;506.75,440.80;512.88,403.09;536.60,432.90" z_order="0">
+    </polygon>
+  </image>
+  <image id="3" name="DERM_969561.jpg" subset="Train" task_id="4" width="1024" height="1024">
+    <polygon label="pigment_network" source="manual" occluded="0" points="664.00,423.16;646.24,404.13;580.27,383.83;520.01,405.40;480.69,425.69;449.61,454.87;429.94,486.59;442.00,522.11;466.10,543.04;494.01,543.67;512.40,521.47;519.38,505.62;541.58,511.32;581.54,451.07;641.17,439.01" z_order="0">
+    </polygon>
+    <polygon label="pigment_network" source="manual" occluded="0" points="653.85,569.05;664.00,601.40;627.85,631.84;586.62,636.28;534.60,626.13;509.87,600.76;526.99,582.37;523.19,562.07;587.88,595.69;628.48,565.87" z_order="0">
+    </polygon>
+  </image>
+  <image id="4" name="ISIC_0000463_downsampled.jpg" subset="Train" task_id="4" width="1024" height="1024">
+    <polygon label="pigment_network" source="manual" occluded="0" points="462.12,727.70;406.68,777.48;346.71,761.64;315.00,734.50;351.23,702.80;368.21,677.91;396.49,693.75;423.65,683.57;447.41,667.72;475.70,645.09" z_order="0">
+    </polygon>
+    <polygon label="pigment_network" source="manual" occluded="0" points="775.56,122.32;664.67,134.77;662.41,200.40;678.25,217.37;638.64,254.71;634.12,332.79;610.35,357.68;661.27,389.37;704.27,307.90;820.82,310.16" z_order="0">
+    </polygon>
+    <polygon label="pigment_network" source="manual" occluded="0" points="722.38,313.55;828.74,313.55;846.85,418.79;821.95,478.76;840.06,548.91;797.06,591.91;799.32,648.49;738.22,648.49;671.46,582.86;707.67,443.68" z_order="0">
+    </polygon>
+    <polygon label="pigment_network" source="manual" occluded="0" points="686.17,602.09;725.77,640.57;649.96,736.75;573.01,792.19;532.28,772.96;463.26,800.11;472.30,676.80;562.83,718.64;548.10,593.00;647.70,616.80" z_order="0">
+    </polygon>
+    <polygon label="pigment_network" source="manual" occluded="0" points="278.82,677.91;190.56,707.33;160.00,650.80;149.80,591.90;177.00,545.50;143.00,516.10;174.70,467.40;319.60,534.20;269.76,577.20;233.55,629.25" z_order="0">
+    </polygon>
+  </image>
+  <image id="5" name="ISIC_0009993.jpg" subset="Train" task_id="4" width="1024" height="1024">
+    <polygon label="pigment_network" source="manual" occluded="0" points="339.92,505.91;396.49,453.86;431.57,451.60;524.40,335.10;471.18,315.82;425.91,341.84;356.89,275.08;305.97,352.03;293.53,422.18;312.76,492.34" z_order="0">
+    </polygon>
+    <polygon label="pigment_network" source="manual" occluded="0" points="484.75,598.70;561.70,620.20;602.43,686.96;584.33,714.12;525.49,694.88;480.23,772.96;416.86,765.04;390.84,702.80;413.47,650.75;460.99,624.73" z_order="0">
+    </polygon>
+  </image>
+  <image id="6" name="ISIC_0013491_downsampled.jpg" subset="Train" task_id="4" width="1024" height="1024">
+    <polygon label="pigment_network" source="manual" occluded="0" points="457.39,588.54;447.56,565.58;427.34,556.30;417.50,573.23;432.26,596.18" z_order="0">
+    </polygon>
+    <polygon label="pigment_network" source="manual" occluded="0" points="587.99,543.73;597.82,522.42;590.17,513.67;575.42,511.49;573.78,532.80" z_order="0">
+    </polygon>
+    <polygon label="pigment_network" source="manual" occluded="0" points="567.22,647.00;558.48,659.02;536.62,663.94;524.60,654.11;535.53,636.07" z_order="0">
+    </polygon>
+  </image>
+  <image id="7" name="ISIC_0025941.jpg" subset="Train" task_id="4" width="1024" height="1024">
+    <polygon label="pigment_network" source="manual" occluded="0" points="358.90,542.40;304.28,607.09;265.47,592.00;292.78,561.82;256.85,556.78;276.25,535.95;225.95,540.26;260.44,479.90;327.27,486.36;311.50,512.20" z_order="0">
+    </polygon>
+    <polygon label="pigment_network" source="manual" occluded="0" points="394.82,674.63;440.81,643.01;490.39,637.27;523.44,614.27;500.45,576.91;456.61,596.31;410.63,612.12;389.07,613.55;396.97,632.95;382.60,663.13" z_order="0">
+    </polygon>
+    <polygon label="pigment_network" source="manual" occluded="0" points="657.37,407.29;620.85,397.20;622.99,367.19;589.34,385.10;575.73,405.15;573.58,430.21;597.93,417.97;613.68,427.35;628.72,426.56;633.74,414.46" z_order="0">
+    </polygon>
+    <polygon label="pigment_network" source="manual" occluded="0" points="433.22,468.17;447.54,455.28;450.41,458.86;462.58,444.46;448.97,438.81;448.97,426.56;432.50,428.06;420.33,421.55;407.44,430.86;418.90,452.41" z_order="0">
+    </polygon>
+    <polygon label="pigment_network" source="manual" occluded="0" points="364.47,493.88;380.94,478.12;380.23,461.01;366.62,459.57;361.61,452.41;365.19,431.64;342.99,423.05;328.66,440.95;338.69,454.56;325.08,483.13" z_order="0">
+    </polygon>
+  </image>
+  <image id="8" name="ISIC_0026083.jpg" subset="Train" task_id="4" width="1024" height="1024">
+    <polygon label="pigment_network" source="manual" occluded="0" points="601.20,565.43;560.93,604.34;560.93,616.62;587.55,605.02;561.61,652.12;574.58,649.39;593.01,691.70;619.63,694.43;636.69,611.16;630.55,573.62" z_order="0">
+    </polygon>
+    <polygon label="pigment_network" source="manual" occluded="0" points="601.05,433.49;625.71,428.55;655.29,440.53;668.67,441.23;678.53,458.84;668.67,475.75;653.18,481.38;634.86,469.41;615.80,461.70;594.00,460.30" z_order="0">
+    </polygon>
+    <polygon label="pigment_network" source="manual" occluded="0" points="669.18,542.24;693.80,548.03;696.70,537.17;684.39,529.20;704.67,497.34;689.46,480.69;667.73,496.62;653.25,497.34;648.18,516.89;659.77,528.48" z_order="0">
+    </polygon>
+  </image>
+  <image id="9" name="ISIC_0027263.jpg" subset="Train" task_id="4" width="1024" height="1024">
+    <polygon label="pigment_network" source="manual" occluded="0" points="421.24,390.09;435.53,407.95;430.53,412.24;403.38,416.52;394.80,398.66" z_order="0">
+    </polygon>
+    <polygon label="pigment_network" source="manual" occluded="0" points="535.00,174.80;508.60,145.50;471.20,150.90;461.50,182.10;426.30,184.10;401.50,210.90;414.80,234.60;482.20,225.10;515.20,232.90;542.10,208.00" z_order="0">
+    </polygon>
+    <polygon label="pigment_network" source="manual" occluded="0" points="671.30,343.70;702.00,330.80;687.00,312.20;676.31,320.79;655.59,322.21;639.87,314.36;618.43,310.07;597.00,330.07;608.43,341.51;625.58,337.22" z_order="0">
+    </polygon>
+    <polygon label="pigment_network" source="manual" occluded="0" points="659.87,371.51;667.02,355.79;695.60,336.50;708.46,342.93;715.60,355.79;704.20,383.70;724.20,401.50;717.00,415.10;670.59,384.37;666.30,375.80" z_order="0">
+    </polygon>
+    <polygon label="pigment_network" source="manual" occluded="0" points="446.96,324.36;428.38,335.79;421.95,350.79;426.24,371.51;415.52,382.94;395.52,381.52;378.37,360.80;381.94,344.36;370.51,322.21;419.10,301.50" z_order="0">
+    </polygon>
+    <polygon label="pigment_network" source="manual" occluded="0" points="367.65,329.36;379.09,367.23;369.08,393.66;297.64,376.51;326.90,339.40" z_order="0">
+    </polygon>
+  </image>
+  <image id="10" name="ISIC_0031034.jpg" subset="Train" task_id="4" width="1024" height="1024">
+    <polygon label="pigment_network" source="manual" occluded="0" points="412.48,562.67;380.17,540.16;377.24,528.42;363.53,526.95;349.34,570.02;362.56,577.36;361.50,595.90;386.05,606.72;407.58,593.02;415.90,575.89" z_order="0">
+    </polygon>
+    <polygon label="pigment_network" source="manual" occluded="0" points="459.95,670.83;473.16,670.34;486.87,694.81;469.25,712.43;455.54,724.67;408.07,702.65;382.60,663.50;406.10,667.90;422.26,689.92;444.29,669.85" z_order="0">
+    </polygon>
+  </image>
+  <image id="11" name="ISIC_0031659.jpg" subset="Train" task_id="4" width="1024" height="1024">
+    <polygon label="pigment_network" source="manual" occluded="0" points="634.54,442.34;660.71,441.13;681.46,444.17;683.83,455.73;678.96,459.38;676.53,480.69;687.55,486.16;657.70,532.40;603.00,504.40;638.25,467.91" z_order="0">
+    </polygon>
+    <polygon label="pigment_network" source="manual" occluded="0" points="597.41,637.09;619.99,655.35;616.28,679.09;617.50,687.61;608.98,700.39;590.72,698.56;566.38,680.91;559.68,665.70;572.46,654.74;587.68,641.96" z_order="0">
+    </polygon>
+    <polygon label="pigment_network" source="manual" occluded="0" points="453.85,432.00;422.81,411.31;385.68,428.96;377.71,453.91;391.77,466.69;403.94,458.78;402.66,447.21;410.64,440.52;430.05,444.78;442.83,442.95" z_order="0">
+    </polygon>
+  </image>
+  <image id="12" name="ISIC_0031852.jpg" subset="Train" task_id="4" width="1024" height="1024">
+    <polygon label="pigment_network" source="manual" occluded="0" points="643.20,364.40;688.98,364.97;712.66,378.42;733.65,387.57;737.41,402.10;718.04,414.48;685.21,417.17;662.07,408.02;661.50,393.50;638.40,379.00" z_order="0">
+    </polygon>
+    <polygon label="pigment_network" source="manual" occluded="0" points="649.70,398.33;604.49,400.48;599.11,415.55;584.04,415.55;581.35,398.33;564.67,387.57;595.90,376.80;626.00,375.20;627.70,385.90;642.70,385.42" z_order="0">
+    </polygon>
+    <polygon label="pigment_network" source="manual" occluded="0" points="441.97,344.52;434.44,352.59;414.53,367.12;397.31,364.43;381.16,374.12;347.80,362.28;360.72,343.98;375.78,350.98;370.40,334.29;416.70,313.30" z_order="0">
+    </polygon>
+    <polygon label="pigment_network" source="manual" occluded="0" points="506.01,355.28;487.18,362.81;454.35,341.29;463.50,330.53;460.27,319.76;479.10,308.50;494.20,313.80;506.00,316.60;513.55,329.45;510.32,339.67" z_order="0">
+    </polygon>
+    <polygon label="pigment_network" source="manual" occluded="0" points="694.90,477.98;676.06,481.74;655.08,500.04;670.15,511.34;693.82,517.80;706.20,522.64;711.04,511.88;718.58,503.27;715.35,496.27;702.43,491.43" z_order="0">
+    </polygon>
+    <polygon label="pigment_network" source="manual" occluded="0" points="700.28,557.62;705.12,543.09;702.43,535.02;705.66,526.95;684.14,519.41;646.47,511.88;647.01,518.34;664.23,533.40;670.68,545.24;691.67,550.62" z_order="0">
+    </polygon>
+    <polygon label="pigment_network" source="manual" occluded="0" points="326.81,483.36;326.81,500.58;316.05,504.88;322.51,515.11;317.66,526.41;305.29,533.94;284.30,524.26;289.68,512.42;291.83,496.27;299.91,480.13" z_order="0">
+    </polygon>
+    <polygon label="pigment_network" source="manual" occluded="0" points="393.00,591.52;407.00,594.75;418.83,618.97;407.53,619.51;398.39,629.73;405.92,637.26;382.24,652.33;369.33,650.18;362.87,638.34;374.17,609.82" z_order="0">
+    </polygon>
+  </image>
+  <image id="13" name="ISIC_0033029.jpg" subset="Train" task_id="4" width="1024" height="1024">
+    <polygon label="pigment_network" source="manual" occluded="0" points="695.22,542.86;704.76,554.48;703.52,563.19;692.73,595.97;655.39,606.76;630.49,598.46;630.91,582.28;627.59,568.17;641.70,555.31;676.13,544.52" z_order="0">
+    </polygon>
+    <polygon label="pigment_network" source="manual" occluded="0" points="623.44,578.55;623.85,602.20;601.45,609.25;585.27,609.66;571.16,599.29;559.54,595.97;557.90,560.70;574.48,555.31;601.03,559.46;613.07,576.89" z_order="0">
+    </polygon>
+    <polygon label="pigment_network" source="manual" occluded="0" points="580.30,473.60;603.10,466.90;623.40,509.20;654.14,495.98;701.03,478.14;706.84,495.15;683.19,513.82;651.65,528.76;611.41,535.39;560.00,547.40" z_order="0">
+    </polygon>
+  </image>
+  <image id="14" name="ISIC_0033586.jpg" subset="Train" task_id="4" width="1024" height="1024">
+    <polygon label="pigment_network" source="manual" occluded="0" points="550.49,560.06;595.24,577.03;596.01,584.75;660.81,577.80;656.20,597.10;621.50,634.10;588.29,637.21;553.58,623.32;534.29,601.72;537.38,580.12" z_order="0">
+    </polygon>
+    <polygon label="pigment_network" source="manual" occluded="0" points="303.78,373.49;302.36,348.62;273.32,346.57;262.70,355.00;257.73,369.88;249.94,379.09;265.52,394.67;269.77,381.92;289.61,396.87;298.11,380.50" z_order="0">
+    </polygon>
+  </image>
+  <image id="15" name="ISIC_0033802.jpg" subset="Train" task_id="4" width="1024" height="1024">
+    <polygon label="pigment_network" source="manual" occluded="0" points="394.10,523.20;342.95,591.43;320.85,597.11;313.27,619.84;328.43,628.68;289.91,670.36;234.70,637.00;257.70,590.80;291.17,552.91;354.90,528.30" z_order="0">
+    </polygon>
+    <polygon label="pigment_network" source="manual" occluded="0" points="279.80,672.88;261.49,666.57;240.02,676.67;240.65,703.19;257.70,723.40;303.80,723.40;303.80,732.87;321.48,740.45;341.06,714.56;316.43,687.41" z_order="0">
+    </polygon>
+    <polygon label="pigment_network" source="manual" occluded="0" points="379.57,768.23;401.04,766.97;423.14,733.50;465.40,738.30;513.80,720.30;507.76,669.10;488.82,648.89;464.82,684.25;401.67,666.57;332.21,670.36" z_order="0">
+    </polygon>
+    <polygon label="pigment_network" source="manual" occluded="0" points="596.16,751.18;598.69,770.76;620.16,785.91;648.57,789.07;658.05,777.07;654.26,756.87;640.36,745.50;631.52,730.35;615.74,743.61;603.11,742.34" z_order="0">
+    </polygon>
+    <polygon label="pigment_network" source="manual" occluded="0" points="720.56,670.36;747.71,653.94;736.98,640.05;710.46,624.26;692.14,630.58;692.77,639.42;692.77,639.42;710.46,641.31;699.72,653.94;700.35,664.68" z_order="0">
+    </polygon>
+    <polygon label="pigment_network" source="manual" occluded="0" points="387.53,563.40;416.27,562.40;429.38,576.01;436.44,560.88;454.59,538.70;478.29,555.84;489.38,573.49;479.30,599.71;434.42,603.24;362.31,600.21" z_order="0">
+    </polygon>
+  </image>
+  <image id="16" name="ISIC_0034141.jpg" subset="Train" task_id="4" width="1024" height="1024">
+    <polygon label="pigment_network" source="manual" occluded="0" points="711.70,426.04;735.30,393.21;756.90,333.70;659.37,265.97;620.38,280.34;587.55,331.64;614.22,339.85;573.20,394.20;655.30,391.20;679.90,432.20" z_order="0">
+    </polygon>
+    <polygon label="pigment_network" source="manual" occluded="0" points="647.06,409.62;603.96,396.28;554.71,402.44;546.50,432.20;580.36,469.14;612.20,512.20;640.90,499.92;689.13,481.45;693.23,453.74;664.50,436.30" z_order="0">
+    </polygon>
+    <polygon label="pigment_network" source="manual" occluded="0" points="710.68,745.15;758.90,744.13;777.37,710.27;759.93,663.07;808.15,650.75;788.66,590.21;749.67,575.85;687.08,599.45;724.02,652.81;734.28,692.82" z_order="0">
+    </polygon>
+    <polygon label="pigment_network" source="manual" occluded="0" points="957.96,490.68;992.85,501.97;1015.42,551.22;1003.11,591.24;978.49,616.89;952.83,614.84;923.08,592.27;906.66,559.43;933.34,549.17;936.42,516.34" z_order="0">
+    </polygon>
+  </image>
+  <image id="17" name="ISIC_0054110.jpg" subset="Train" task_id="4" width="1024" height="1024">
+    <polygon label="pigment_network" source="manual" occluded="0" points="524.13,410.06;541.27,400.96;559.47,397.75;587.32,374.72;587.86,361.33;556.26,357.05;530.56,364.01;526.81,375.79;498.96,386.50;498.42,407.39" z_order="0">
+    </polygon>
+    <polygon label="pigment_network" source="manual" occluded="0" points="459.87,394.53;473.79,387.04;472.72,374.18;482.36,367.76;487.18,337.23;472.18,333.48;466.83,344.19;467.36,353.83;455.05,362.94;435.23,385.97" z_order="0">
+    </polygon>
+  </image>
+  <image id="18" name="ISIC_0054167.jpg" subset="Train" task_id="4" width="1024" height="1024">
+    <polygon label="pigment_network" source="manual" occluded="0" points="773.10,533.12;757.83,601.15;728.67,594.21;742.56,550.48;689.80,583.80;657.17,565.06;667.59,537.29;692.58,514.38;717.57,537.29;748.11,539.37" z_order="0">
+    </polygon>
+    <polygon label="pigment_network" source="manual" occluded="0" points="255.83,159.14;261.21,130.70;232.77,123.78;219.70,132.23;218.93,117.63;193.57,103.79;177.43,126.85;162.06,140.69;149.76,128.39;136.69,146.84;134.39,163.75;145.15,171.43;142.07,191.42;121.32,182.19;102.10,190.65;105.95,236.77;135.92,251.37;115.17,281.35;142.84,300.56;151.30,295.95;162.06,335.92;194.34,336.69;195.90,309.80;175.90,292.90;172.80,259.80;191.30,231.40;164.40,207.60;187.40,182.20;171.30,155.30;238.15,151.45" z_order="0">
+    </polygon>
+    <polygon label="pigment_network" source="manual" occluded="0" points="461.05,215.25;435.69,223.70;398.79,199.10;402.64,185.27;390.34,184.50;377.27,216.01;360.36,192.19;357.29,165.28;332.69,149.14;329.62,127.62;353.44,105.33;374.97,133.77;381.88,153.76;394.18,163.75;397.26,147.61;388.80,132.23;388.03,121.47;404.17,118.40;423.39,109.18;428.00,88.42;443.37,81.50;445.68,106.10;465.66,139.92;415.70,150.68;403.40,167.59;431.84,176.81;435.69,193.72;448.75,199.87;451.80,154.50;465.70,153.00" z_order="0">
+    </polygon>
+    <polygon label="pigment_network" source="manual" occluded="0" points="529.40,246.00;535.60,200.60;557.90,202.90;554.80,304.40;590.10,321.30;580.10,386.60;505.60,419.70;493.30,355.90;519.50,312.10;500.30,288.30" z_order="0">
+    </polygon>
+    <polygon label="pigment_network" source="manual" occluded="0" points="610.93,301.33;621.69,295.18;657.05,312.09;657.82,321.32;647.06,325.93;647.06,338.99;631.69,348.22;630.92,356.67;620.16,359.75;607.09,342.84" z_order="0">
+    </polygon>
+    <polygon label="pigment_network" source="manual" occluded="0" points="736.99,301.33;760.05,299.03;776.96,304.41;796.17,340.53;787.72,359.75;762.35,364.36;733.91,382.81;728.53,361.28;723.15,343.61;723.92,311.32" z_order="0">
+    </polygon>
+    <polygon label="pigment_network" source="manual" occluded="0" points="916.85,301.33;957.58,343.61;913.77,362.05;914.54,375.89;929.91,409.71;919.15,423.54;862.27,385.11;863.81,363.59;860.74,337.46;897.63,324.39" z_order="0">
+    </polygon>
+    <polygon label="pigment_network" source="manual" occluded="0" points="818.46,345.14;816.92,374.35;839.21,397.41;836.14,403.56;808.47,390.49;800.78,403.56;780.80,400.48;767.73,418.93;739.29,406.63;762.40,373.60" z_order="0">
+    </polygon>
+    <polygon label="pigment_network" source="manual" occluded="0" points="666.27,322.08;697.79,367.43;674.73,396.64;640.91,406.63;643.22,422.77;617.08,451.21;600.94,446.60;607.09,375.89;624.77,363.59;653.21,343.61" z_order="0">
+    </polygon>
+    <polygon label="pigment_network" source="manual" occluded="0" points="490.26,515.78;511.01,520.39;505.63,550.37;477.96,580.34;445.68,554.21;434.92,506.55;461.05,501.94;463.36,538.84;475.66,540.37;485.65,528.08" z_order="0">
+    </polygon>
+    <polygon label="pigment_network" source="manual" occluded="0" points="232.00,638.00;276.58,648.75;275.81,671.81;305.79,671.04;315.78,717.16;299.64,787.87;245.84,790.94;224.32,711.01;247.37,697.17;215.09,664.12" z_order="0">
+    </polygon>
+    <polygon label="pigment_network" source="manual" occluded="0" points="579.42,694.10;540.99,729.45;540.99,761.74;531.76,773.27;514.09,757.13;502.56,797.09;539.50,812.50;566.40,777.90;565.60,756.40;599.40,737.91" z_order="0">
+    </polygon>
+    <polygon label="pigment_network" source="manual" occluded="0" points="580.19,789.41;606.32,799.40;607.09,824.76;595.56,836.29;611.70,856.28;576.34,918.54;538.68,915.46;518.70,880.11;557.90,859.35;543.29,824.76" z_order="0">
+    </polygon>
+    <polygon label="pigment_network" source="manual" occluded="0" points="222.01,608.01;178.97,577.27;167.44,591.10;216.63,621.85;205.10,641.83;139.77,592.64;151.30,564.97;184.35,548.83;205.10,565.74;240.46,582.65" z_order="0">
+    </polygon>
+    <polygon label="pigment_network" source="manual" occluded="0" points="186.65,374.35;154.37,404.33;134.39,385.11;137.46,366.66;121.32,384.34;103.64,368.97;112.10,352.06;135.15,352.83;170.51,355.13;174.35,366.66" z_order="0">
+    </polygon>
+    <polygon label="pigment_network" source="manual" occluded="0" points="742.90,910.81;768.92,870.83;802.55,870.83;825.39,909.54;816.51,926.67;792.50,932.50;790.90,953.50;775.00,955.50;766.30,928.30;748.50,933.20" z_order="0">
+    </polygon>
+    <polygon label="pigment_network" source="manual" occluded="0" points="830.86,863.25;833.74,915.78;853.89,920.10;915.10,851.70;935.90,774.00;910.00,725.10;923.70,703.50;903.60,694.10;882.68,794.16;869.72,835.90" z_order="0">
+    </polygon>
+  </image>
+  <image id="19" name="ISIC_0055161.jpg" subset="Train" task_id="4" width="1024" height="1024">
+    <polygon label="pigment_network" source="manual" occluded="0" points="347.74,422.80;340.32,448.02;312.88,466.56;292.11,474.72;272.83,470.27;277.28,456.18;286.92,445.79;289.14,436.89;314.36,431.70;330.68,423.54" z_order="0">
+    </polygon>
+    <polygon label="pigment_network" source="manual" occluded="0" points="370.00,672.00;364.10,653.50;354.40,634.90;334.40,634.20;314.40,618.60;291.40,627.50;315.10,635.70;332.10,646.00;340.32,663.86;355.20,677.20" z_order="0">
+    </polygon>
+    <polygon label="pigment_network" source="manual" occluded="0" points="688.18,307.09;701.53,302.64;723.04,310.06;730.46,338.99;714.14,341.21;703.02,333.05;693.38,331.57;681.51,331.57;679.28,321.19;677.06,309.32" z_order="0">
+    </polygon>
+  </image>
+  <image id="20" name="ISIC_0056364.jpg" subset="Train" task_id="4" width="1024" height="1024">
+    <polygon label="pigment_network" source="manual" occluded="0" points="616.05,344.22;641.70,352.50;663.95,330.77;685.00,321.50;676.55,259.35;616.89,220.69;580.76,213.97;586.64,259.35;575.72,289.60;598.41,310.61" z_order="0">
+    </polygon>
+    <polygon label="pigment_network" source="manual" occluded="0" points="540.40,215.70;485.81,210.61;447.15,205.57;437.91,182.04;465.64,172.80;465.64,172.80;465.64,172.80;483.29,177.84;502.61,167.76;528.66,177.84" z_order="0">
+    </polygon>
+  </image>
+  <image id="21" name="ISIC_0058138.jpg" subset="Train" task_id="4" width="1024" height="1024">
+    <polygon label="pigment_network" source="manual" occluded="0" points="623.47,436.55;656.18,413.30;705.60,414.75;777.55,358.79;771.00,343.53;716.50,339.89;681.61,341.35;641.60,332.60;587.90,374.80;597.30,425.70" z_order="0">
+    </polygon>
+    <polygon label="pigment_network" source="manual" occluded="0" points="429.15,226.07;435.24,203.45;414.37,188.67;372.62,182.58;341.31,197.36;349.13,218.24;372.62,232.15;389.14,253.03;392.62,214.76;414.37,234.76" z_order="0">
+    </polygon>
+    <polygon label="pigment_network" source="manual" occluded="0" points="49.94,287.82;72.56,287.82;95.17,272.16;116.04,278.25;117.78,296.52;142.14,301.73;162.10,280.00;121.20,260.00;103.00,238.30;62.12,239.11" z_order="0">
+    </polygon>
+  </image>
+  <image id="22" name="ISIC_0058591.jpg" subset="Train" task_id="4" width="1024" height="1024">
+    <polygon label="pigment_network" source="manual" occluded="0" points="477.58,311.88;482.74,289.33;465.98,276.45;480.16,239.73;433.77,233.93;382.20,265.50;390.00,308.60;421.50,322.80;445.40,294.50;447.30,318.97" z_order="0">
+    </polygon>
+  </image>
+  <image id="23" name="ISIC_0058658.jpg" subset="Train" task_id="4" width="1024" height="1024">
+    <polygon label="pigment_network" source="manual" occluded="0" points="352.87,238.98;379.50,126.00;281.03,140.52;190.55,180.44;118.70,290.87;118.70,406.62;199.86,454.52;265.06,466.50;221.15,382.68;278.36,257.61" z_order="0">
+    </polygon>
+    <polygon label="pigment_network" source="manual" occluded="0" points="426.05,172.46;505.88,113.91;527.17,161.81;622.96,143.19;617.64,245.63;561.76,249.63;503.22,328.13;412.75,322.80;493.91,223.02;489.91,172.46" z_order="0">
+    </polygon>
+    <polygon label="pigment_network" source="manual" occluded="0" points="645.60,789.80;682.80,784.50;714.80,759.20;706.80,820.40;652.20,808.40;649.60,879.00;571.10,904.20;499.20,885.60;487.25,828.39;561.80,763.20" z_order="0">
+    </polygon>
+    <polygon label="pigment_network" source="manual" occluded="0" points="458.00,872.30;399.44,849.68;391.46,910.89;312.96,885.61;319.61,839.04;289.01,851.01;250.42,690.02;298.32,690.02;335.58,796.46;419.40,780.50" z_order="0">
+    </polygon>
+    <polygon label="pigment_network" source="manual" occluded="0" points="266.39,668.73;215.83,692.68;173.25,692.68;182.57,623.50;146.64,616.84;171.92,574.27;132.01,562.29;191.88,485.12;229.14,490.45;213.17,602.21" z_order="0">
+    </polygon>
+    <polygon label="pigment_network" source="manual" occluded="0" points="676.18,551.65;746.70,600.88;765.33,716.63;677.52,753.89;536.48,684.70;561.76,655.43;705.46,704.66;733.40,678.05;670.86,632.81;637.60,563.62" z_order="0">
+    </polygon>
+  </image>
+  <image id="24" name="ISIC_0060114.jpg" subset="Train" task_id="4" width="1024" height="1024">
+    <polygon label="pigment_network" source="manual" occluded="0" points="405.95,538.10;352.19,544.82;337.90,591.86;353.87,621.27;398.39,578.42;426.95,585.14;403.43,622.11;521.04,626.31;533.64,590.18;556.33,585.14;586.57,605.30;672.30,573.40;677.30,541.50;658.82,517.10;668.06,464.17;649.60,441.50;630.30,423.80;595.80,413.80;509.30,393.60;520.20,429.73;495.84,425.53;484.92,395.28;430.31,395.28;407.63,421.33;414.35,450.73;366.47,439.81;305.98,503.65;293.38,528.02;308.50,563.30;455.52,469.21;495.84,473.41;522.72,455.77;570.61,467.53;607.57,479.29;588.25,526.34;539.53,558.26;499.20,583.46;453.00,585.14;411.83,570.86;395.87,555.74" z_order="0">
+    </polygon>
+  </image>
+  <image id="25" name="ISIC_0060238.jpg" subset="Train" task_id="4" width="1024" height="1024">
+    <polygon label="pigment_network" source="manual" occluded="0" points="327.70,284.89;387.50,254.40;432.07,206.32;425.00,172.30;359.36,155.90;310.11,193.42;242.09,205.15;197.53,240.33;258.50,275.50;296.00,241.50" z_order="0">
+    </polygon>
+    <polygon label="pigment_network" source="manual" occluded="0" points="126.00,775.10;169.40,783.30;175.25,812.60;231.54,777.42;281.96,812.60;382.80,880.60;339.40,897.00;311.30,921.70;254.70,860.40;161.20,832.50" z_order="0">
+    </polygon>
+    <polygon label="pigment_network" source="manual" occluded="0" points="534.73,889.97;539.78,950.65;589.09,960.76;643.45,948.12;691.49,920.31;748.40,887.40;704.13,846.98;653.56,887.44;611.80,903.90;578.97,872.27" z_order="0">
+    </polygon>
+    <polygon label="pigment_network" source="manual" occluded="0" points="314.76,940.53;342.57,925.36;376.70,946.90;353.90,978.50;309.70,986.04" z_order="0">
+    </polygon>
+  </image>
+  <image id="26" name="ISIC_0060764.jpg" subset="Train" task_id="4" width="1024" height="1024">
+    <polygon label="pigment_network" source="manual" occluded="0" points="278.09,600.46;353.95,566.33;328.66,506.91;364.06,495.54;356.47,448.76;450.02,457.61;485.42,487.95;432.33,538.52;364.06,606.79;300.85,647.24" z_order="0">
+    </polygon>
+    <polygon label="pigment_network" source="manual" occluded="0" points="338.78,702.86;386.81,696.54;432.33,706.66;472.78,705.39;472.78,782.51;443.70,786.30;398.19,733.20;371.64,781.24;312.23,809.06;285.68,766.07" z_order="0">
+    </polygon>
+    <polygon label="pigment_network" source="manual" occluded="0" points="700.48,623.92;790.00,619.85;823.91,579.84;793.39,554.07;768.98,518.81;721.51,492.36;696.41,475.40;675.39,501.17;692.35,550.68;686.24,594.76" z_order="0">
+    </polygon>
+  </image>
+  <image id="27" name="ISIC_0061131.jpg" subset="Train" task_id="4" width="1024" height="1024">
+    <polygon label="pigment_network" source="manual" occluded="0" points="501.55,345.38;468.52,316.47;439.62,310.28;434.46,277.25;414.85,251.44;373.56,232.86;277.56,246.28;229.04,286.54;229.04,305.12;189.82,308.22;141.30,342.28;89.69,422.79;53.56,475.44;59.75,547.70;73.17,591.05;120.66,676.73;200.14,668.47;203.24,735.56;314.72,826.40;365.30,810.92;394.20,832.59;411.75,822.27;539.70,856.30;603.75,847.05;698.71,769.63;725.55,759.31;728.65,674.66;647.10,596.21;605.81,569.37;614.10,478.50" z_order="0">
+    </polygon>
+    <polygon label="pigment_network" source="manual" occluded="0" points="490.20,204.99;520.13,204.99;535.62,216.35;543.88,184.35;568.65,185.38;571.75,220.47;590.33,186.41;633.68,184.35;631.62,207.06;645.04,207.06;650.20,189.51;729.70,188.50;805.03,204.99;797.81,250.41;828.78,249.38;846.30,215.30;895.87,233.89;885.55,271.05;773.00,280.30;774.07,225.64;731.74,259.70;693.55,258.67;681.16,239.06;655.36,254.54;634.71,242.15;634.71,221.51;618.20,221.51;597.55,254.54;560.39,259.70;476.78,254.54" z_order="0">
+    </polygon>
+    <polygon label="pigment_network" source="manual" occluded="0" points="910.32,236.99;954.71,262.80;911.35,277.25;911.35,287.57;930.97,295.83;932.00,328.86;918.58,353.63;926.84,353.63;950.58,345.38;965.03,366.02;939.23,383.57;944.39,393.89;960.90,385.63;961.93,408.34;944.39,428.99;932.00,413.50;926.84,423.83;943.35,443.44;927.87,458.92;883.48,465.12;865.94,453.76;889.68,423.83;903.10,399.05;893.81,374.28;914.45,370.15;896.90,361.89;891.74,351.57;874.19,344.34;837.00,286.50;880.40,286.50" z_order="0">
+    </polygon>
+    <polygon label="pigment_network" source="manual" occluded="0" points="553.17,386.67;590.33,372.21;557.30,344.34;563.49,300.99;618.20,305.12;610.97,325.76;650.20,328.86;663.62,353.63;684.26,380.47;691.49,356.73;730.71,329.89;765.81,332.99;804.00,335.05;836.00,355.70;862.84,378.41;846.32,406.28;828.78,387.70;837.03,424.86;877.29,395.96;884.52,416.60;840.13,498.15;801.94,483.70;831.87,454.79;778.20,445.50;746.20,428.99;719.36,450.66;641.94,451.70;625.42,463.05;597.55,454.79;570.71,421.76" z_order="0">
+    </polygon>
+    <polygon label="pigment_network" source="manual" occluded="0" points="674.97,459.96;717.29,459.95;734.84,476.47;763.74,472.34;788.52,480.60;788.52,488.86;806.07,491.95;844.26,509.50;853.55,492.99;893.81,486.79;915.48,497.12;900.00,516.73;904.13,548.73;903.10,564.21;844.26,585.89;820.52,579.70;805.03,561.11;807.10,528.08;829.81,514.66;776.13,519.83;799.87,497.12;781.29,497.12;769.94,518.79;732.78,505.37;734.84,486.79;722.45,476.47;716.26,478.54;720.39,491.95;699.74,513.63;671.87,497.12" z_order="0">
+    </polygon>
+    <polygon label="pigment_network" source="manual" occluded="0" points="786.45,661.24;807.10,650.92;807.10,635.44;796.78,626.15;791.61,602.40;805.03,592.08;797.81,566.28;753.42,598.28;754.45,634.40;763.74,656.08" z_order="0">
+    </polygon>
+  </image>
+  <image id="28" name="ISIC_0061629.jpg" subset="Train" task_id="4" width="1024" height="1024">
+    <polygon label="pigment_network" source="manual" occluded="0" points="541.01,279.88;602.66,277.25;628.89,264.14;613.15,226.10;590.85,236.59;576.43,220.86;564.62,240.53;541.01,207.74;509.54,210.36;441.33,211.67" z_order="0">
+    </polygon>
+    <polygon label="pigment_network" source="manual" occluded="0" points="642.01,371.69;664.30,359.88;694.47,341.52;683.98,319.22;703.65,323.16;673.48,290.37;655.12,283.81;642.01,307.42;642.01,328.41;626.27,353.33" z_order="0">
+    </polygon>
+  </image>
+  <image id="29" name="ISIC_0064129.jpg" subset="Train" task_id="4" width="1024" height="1024">
+    <polygon label="pigment_network" source="manual" occluded="0" points="432.15,868.78;475.43,839.92;492.49,813.69;505.60,767.79;513.50,697.00;466.20,687.80;488.60,744.20;462.40,733.70;425.60,765.30;398.05,803.20" z_order="0">
+    </polygon>
+    <polygon label="pigment_network" source="manual" occluded="0" points="513.50,618.30;516.10,681.20;464.90,651.10;474.10,615.60;449.20,580.20;464.90,512.00;551.50,521.20;628.90,571.00;609.22,602.53;547.60,657.60" z_order="0">
+    </polygon>
+    <polygon label="pigment_network" source="manual" occluded="0" points="628.89,535.64;642.01,513.34;668.24,484.48;744.31,512.03;716.77,559.24;687.91,586.79;651.19,615.64;624.96,603.84;635.45,577.61;643.32,559.24" z_order="0">
+    </polygon>
+    <polygon label="pigment_network" source="manual" occluded="0" points="744.31,535.64;750.87,510.72;771.85,506.78;815.14,515.96;836.12,512.03;878.09,557.93;870.22,592.03;830.87,603.84;799.40,580.23;757.43,574.98" z_order="0">
+    </polygon>
+    <polygon label="pigment_network" source="manual" occluded="0" points="908.26,623.51;920.06,648.43;968.59,657.61;988.26,698.27;971.21,735.00;989.58,801.89;948.92,808.45;887.27,738.93;799.40,694.34;845.30,639.25" z_order="0">
+    </polygon>
+  </image>
+  <image id="30" name="ISIC_0064784.jpg" subset="Train" task_id="4" width="1024" height="1024">
+    <polygon label="pigment_network" source="manual" occluded="0" points="467.57,261.51;504.29,289.06;579.05,273.32;626.27,275.94;697.09,291.68;725.95,272.01;731.19,216.92;624.96,209.05;533.14,199.87;462.32,212.99" z_order="0">
+    </polygon>
+  </image>
+  <image id="31" name="ISIC_0067653.jpg" subset="Train" task_id="4" width="1024" height="1024">
+    <polygon label="pigment_network" source="manual" occluded="0" points="692.42,284.05;820.82,286.24;848.26,338.92;782.41,354.29;771.40,423.10;826.40,426.00;909.90,481.60;650.70,548.50;569.50,453.10;571.70,280.80" z_order="0">
+    </polygon>
+    <polygon label="pigment_network" source="manual" occluded="0" points="743.72,649.23;893.84,674.25;954.18,647.76;923.27,616.85;940.93,575.64;801.12,552.10;949.77,479.98;1024.00,625.54;944.50,784.40;807.00,790.50;701.00,671.30" z_order="0">
+    </polygon>
+  </image>
+  <image id="32" name="ISIC_0068617.jpg" subset="Train" task_id="4" width="1024" height="1024">
+    <polygon label="pigment_network" source="manual" occluded="0" points="424.40,259.30;303.70,391.60;343.40,616.90;425.80,803.80;617.10,942.10;952.70,889.10;1024.00,693.40;1024.00,312.20;818.00,477.20;594.20,470.70" z_order="0">
+    </polygon>
+  </image>
+  <image id="33" name="ISIC_0069291.jpg" subset="Train" task_id="4" width="1024" height="1024">
+    <polygon label="pigment_network" source="manual" occluded="0" points="955.01,364.93;835.36,454.12;849.50,561.80;919.12,589.00;993.10,620.50;1021.36,584.65;1016.30,537.20;1024.00,504.13;1012.66,462.82;994.17,428.02;961.54,414.96" z_order="0">
+    </polygon>
+    <polygon label="pigment_network" source="manual" occluded="0" points="545.92,654.70;626.41,662.31;613.36,710.17;641.64,717.78;645.99,805.89;699.29,797.19;689.50,874.41;570.94,908.13;537.22,838.52;502.42,744.98" z_order="0">
+    </polygon>
+  </image>
+  <image id="34" name="ISIC_0070503.jpg" subset="Train" task_id="4" width="1024" height="1024">
+    <polygon label="pigment_network" source="manual" occluded="0" points="483.70,350.44;517.43,349.04;538.52,315.30;587.72,327.95;629.89,330.76;635.51,371.53;614.42,408.08;573.66,426.35;556.79,406.67;485.10,389.80" z_order="0">
+    </polygon>
+  </image>
+  <image id="35" name="ISIC_0071346.jpg" subset="Train" task_id="4" width="1024" height="1024">
+    <polygon label="pigment_network" source="manual" occluded="0" points="455.60,531.12;474.74,518.36;479.52,492.84;450.82,472.11;414.14,456.96;414.14,456.96;385.43,452.17;378.30,481.70;380.65,516.76;389.42,531.11;383.04,552.64;404.57,556.63;399.78,576.57;425.30,594.11;446.83,587.73;454.01,598.89;474.74,589.32;482.71,609.26;501.85,595.70;493.08,572.58;512.22,551.85;506.63,534.30;487.50,524.74;449.22,545.47;434.87,543.08;434.87,531.91;435.67,517.56;432.48,502.41;438.06,498.42;448.42,511.18" z_order="0">
+    </polygon>
+  </image>
+  <image id="36" name="ISIC_0072358.jpg" subset="Train" task_id="4" width="1024" height="1024">
+    <polygon label="pigment_network" source="manual" occluded="0" points="490.96,335.12;518.87,342.10;560.74,365.03;641.50,486.67;648.48,510.60;642.50,520.57;659.45,538.51;616.58,622.26;536.82,649.18;471.01,686.07;417.18,659.15;438.11,638.21;527.84,620.27;520.86,600.33;604.61,588.36;621.56,553.47;599.63,533.53;590.65,503.62;590.65,486.67;558.75,480.69;566.73,442.80;551.77,428.84;554.76,401.92;540.80,400.93;536.82,377.00;429.14,383.98;446.09,365.03;447.09,341.11;473.00,348.10;488.96,351.08" z_order="0">
+    </polygon>
+    <polygon label="pigment_network" source="manual" occluded="0" points="427.10,289.30;386.30,315.20;390.30,291.30;426.20,258.30;468.00,287.30;503.90,289.30;491.00,316.20;505.90,326.10;465.03,339.11;423.16,332.13" z_order="0">
+    </polygon>
+  </image>
+  <image id="37" name="ISIC_0072694.jpg" subset="Train" task_id="4" width="1024" height="1024">
+    <polygon label="pigment_network" source="manual" occluded="0" points="604.59,549.82;737.38,564.05;776.50,681.42;723.15,716.98;725.52,786.93;711.29,817.76;647.27,834.35;631.86,917.34;547.69,938.68;519.20,967.10;464.70,988.50;426.80,938.70;310.60,950.50;157.60,826.10;131.60,564.00;309.40,311.50;430.30,211.90;544.10,227.40;593.90,300.90;726.70,300.90;755.20,430.10;729.00,541.40;565.50,472.80;579.70,370.80;467.10,350.60;316.50,492.90;243.00,660.10;294.00,822.50;450.50,880.60;687.60,669.60" z_order="0">
+    </polygon>
+  </image>
+  <image id="0" name="ISIC_0060233.jpg" subset="Validation" task_id="5" width="1024" height="1024">
+    <polygon label="pigment_network" source="manual" occluded="0" points="534.96,488.58;541.79,528.02;479.22,531.17;414.03,511.19;360.40,511.19;322.55,521.18;323.60,503.31;345.15,482.80;370.92,488.06;414.56,483.85;432.96,500.68;458.19,494.37;468.18,480.17;506.60,480.70;507.09,500.68;524.97,477.54;561.24,463.87;586.48,465.98;603.83,469.66;622.23,450.20;671.66,459.67;669.00,474.90;622.80,464.90;584.40,497.50;565.98,479.65" z_order="0">
+    </polygon>
+    <polygon label="pigment_network" source="manual" occluded="0" points="626.56,520.24;677.50,526.82;695.03,544.89;678.05,583.78;634.78,587.62;623.82,610.62;611.77,644.58;600.82,635.27;597.53,590.90;621.09,544.89" z_order="0">
+    </polygon>
+    <polygon label="pigment_network" source="manual" occluded="0" points="377.30,650.00;368.50,652.80;322.00,633.10;287.50,606.79;320.92,575.02;300.10,549.28;309.41,522.44;329.13,538.87;332.40,583.80;326.39,612.27" z_order="0">
+    </polygon>
+    <polygon label="pigment_network" source="manual" occluded="0" points="391.26,663.09;404.23,675.73;409.50,673.00;414.50,674.80;438.80,662.50;462.90,672.20;433.82,703.00;409.22,697.68;393.92,704.33;373.31,677.06" z_order="0">
+    </polygon>
+    <polygon label="pigment_network" source="manual" occluded="0" points="500.12,665.49;498.00,677.48;512.58,680.30;529.05,681.01;567.30,646.00;602.40,642.20;598.10,633.50;557.70,636.90;531.87,665.96;521.99,673.48" z_order="0">
+    </polygon>
+  </image>
+  <image id="1" name="ISIC_0065918.jpg" subset="Validation" task_id="5" width="1024" height="1024">
+    <polygon label="pigment_network" source="manual" occluded="0" points="349.46,451.09;383.90,527.41;457.42,579.53;476.97,616.76;444.39,661.44;335.50,628.00;302.90,660.50;327.10,733.10;103.70,661.40;223.81,460.40" z_order="0">
+    </polygon>
+    <polygon label="pigment_network" source="manual" occluded="0" points="629.61,313.35;658.46,279.84;681.73,247.27;677.07,208.18;637.98,183.05;565.39,194.22;517.92,180.25;502.10,207.25;526.30,237.96;563.53,235.17" z_order="0">
+    </polygon>
+  </image>
+  <image id="2" name="ISIC_0067511.jpg" subset="Validation" task_id="5" width="1024" height="1024">
+    <polygon label="pigment_network" source="manual" occluded="0" points="736.10,684.40;848.88,810.32;873.79,784.09;939.37,799.82;1022.00,755.23;1023.31,624.08;935.44,561.12;1024.00,522.05;1024.00,495.68;1020.69,356.52;980.03,343.41;919.70,372.26;864.61,326.36;763.62,313.24;721.66,353.90;671.82,330.29;663.95,248.98;644.27,247.67;629.85,264.72;573.50,246.40;527.55,298.82;484.30,268.60;472.50,233.20;410.82,183.40;383.28,196.52;324.26,157.17;256.06,146.68;132.77,209.63;97.40,258.20;103.92,310.62;73.76,403.74;0.31,408.98;2.93,482.43;52.77,529.65;52.77,566.37;98.67,622.77;113.10,626.70;134.09,671.29;179.99,697.52;123.60,771.00;152.40,852.30;197.04,865.40;223.27,882.45;261.31,870.65;279.70,823.40;309.80,847.00;374.10,860.15;444.92,868.02;429.18,907.37;482.96,933.60;557.71,923.11;649.52,871.96;742.64,929.67;795.10,904.75;801.70,760.50;716.41,668.67;627.22,698.83;578.70,650.30;510.50,700.15;371.50,708.00;278.36,616.21;246.90,565.10;291.50,532.20;315.00,464.10;256.06,372.26;299.34,335.54;341.30,380.10;393.70,393.20;427.87,466.69;461.97,445.71;509.19,491.61;566.89,527.02;604.93,509.97;632.47,477.18;675.75,549.32;698.05,519.15;722.97,549.32;784.60,587.40;830.51,553.25;844.94,584.73;867.24,638.50" z_order="0">
+    </polygon>
+  </image>
+  <image id="3" name="ISIC_0069918.jpg" subset="Validation" task_id="5" width="1024" height="1024">
+    <polygon label="pigment_network" source="manual" occluded="0" points="552.27,704.40;539.03,673.51;506.25,659.01;474.73,677.92;482.92,703.14;496.79,714.49;513.82,727.73;527.05,726.47;533.99,717.64;540.92,707.55" z_order="0">
+    </polygon>
+  </image>
+  <image id="4" name="ISIC_0072868.jpg" subset="Validation" task_id="5" width="1024" height="1024">
+    <polygon label="pigment_network" source="manual" occluded="0" points="286.70,878.51;301.66,883.75;312.13,908.43;307.64,924.13;276.23,929.37;262.77,914.41;265.76,897.21;276.98,885.24" z_order="0">
+    </polygon>
+    <polygon label="pigment_network" source="manual" occluded="0" points="603.81,707.99;620.26,707.24;638.21,724.44;631.50,743.90;605.30,740.15;589.60,739.40;591.09,722.20;593.34,716.22" z_order="0">
+    </polygon>
+    <polygon label="pigment_network" source="manual" occluded="0" points="698.79,898.70;715.24,912.91;715.24,928.62;703.28,951.80;674.11,948.07;662.14,939.84;678.60,918.15;679.35,903.94" z_order="0">
+    </polygon>
+    <polygon label="pigment_network" source="manual" occluded="0" points="459.91,799.36;450.80,717.70;514.90,721.10;522.86,702.95;503.58,680.84;482.03,686.51;474.66,706.36;466.72,703.52;452.54,667.23;436.66,658.16;419.08,672.33;399.24,672.90;391.30,701.25;384.49,735.28;370.88,747.75;374.85,752.29;396.97,744.35;408.31,762.50;389.03,754.56;389.03,791.42" z_order="0">
+    </polygon>
+  </image>
+</annotations>

@@ -1,0 +1,554 @@
+<?xml version="1.0" encoding="utf-8"?>
+<annotations>
+  <version>1.1</version>
+  <meta>
+    <project>
+      <id>1</id>
+      <name>segImg</name>
+      <bugtracker></bugtracker>
+      <created>2026-12-06 16:23:58.513926+00:00</created>
+      <updated>2026-12-08 12:21:01.290075+00:00</updated>
+      <tasks>
+        <task>
+          <id>1</id>
+          <name>segImgTrain1</name>
+          <size>34</size>
+          <mode>annotation</mode>
+          <overlap>0</overlap>
+          <bugtracker></bugtracker>
+          <created>2026-12-06 16:25:13.419360+00:00</created>
+          <updated>2026-12-08 12:21:01.288157+00:00</updated>
+          <subset>default</subset>
+          <start_frame>0</start_frame>
+          <stop_frame>33</stop_frame>
+          <frame_filter></frame_filter>
+          <segments>
+            <segment>
+              <id>1</id>
+              <start>0</start>
+              <stop>33</stop>
+              <url>http://localhost:8080/api/projects/1/dataset/export/api/jobs/1</url>
+            </segment>
+          </segments>
+          <owner>
+            <username>angela</username>
+            <email>angela.w.med@gmail.com</email>
+          </owner>
+          <assignee></assignee>
+        </task>
+        <task>
+          <id>2</id>
+          <name>segImgVal1</name>
+          <size>9</size>
+          <mode>annotation</mode>
+          <overlap>0</overlap>
+          <bugtracker></bugtracker>
+          <created>2026-12-06 16:26:31.591188+00:00</created>
+          <updated>2026-12-07 22:55:24.291835+00:00</updated>
+          <subset>default</subset>
+          <start_frame>0</start_frame>
+          <stop_frame>8</stop_frame>
+          <frame_filter></frame_filter>
+          <segments>
+            <segment>
+              <id>2</id>
+              <start>0</start>
+              <stop>8</stop>
+              <url>http://localhost:8080/api/projects/1/dataset/export/api/jobs/2</url>
+            </segment>
+          </segments>
+          <owner>
+            <username>angela</username>
+            <email>angela.w.med@gmail.com</email>
+          </owner>
+          <assignee></assignee>
+        </task>
+        <task>
+          <id>3</id>
+          <name>segImgTest1</name>
+          <size>7</size>
+          <mode>annotation</mode>
+          <overlap>0</overlap>
+          <bugtracker></bugtracker>
+          <created>2026-12-06 16:27:23.825510+00:00</created>
+          <updated>2026-12-07 22:46:47.275884+00:00</updated>
+          <subset>default</subset>
+          <start_frame>0</start_frame>
+          <stop_frame>6</stop_frame>
+          <frame_filter></frame_filter>
+          <segments>
+            <segment>
+              <id>3</id>
+              <start>0</start>
+              <stop>6</stop>
+              <url>http://localhost:8080/api/projects/1/dataset/export/api/jobs/3</url>
+            </segment>
+          </segments>
+          <owner>
+            <username>angela</username>
+            <email>angela.w.med@gmail.com</email>
+          </owner>
+          <assignee></assignee>
+        </task>
+      </tasks>
+      <subsets>default</subsets>
+      <owner>
+        <username>angela</username>
+        <email>angela.w.med@gmail.com</email>
+      </owner>
+      <assignee></assignee>
+      <labels>
+        <label>
+          <name>pigment_network</name>
+          <color>#fe2bea</color>
+          <type>any</type>
+          <attributes>
+          </attributes>
+        </label>
+      </labels>
+    </project>
+    <dumped>2026-12-11 23:27:21.938720+00:00</dumped>
+  </meta>
+  <image id="0" name="DERM_147123.jpg" subset="default" task_id="1" width="1024" height="1024">
+    <polygon label="pigment_network" source="manual" occluded="0" points="668.27,355.84;711.30,397.33;781.23,397.33;785.07,435.75;768.17,555.62;632.16,619.40;581.44,604.03;566.84,547.94;581.44,477.25;620.63,412.70" z_order="0">
+    </polygon>
+    <polygon label="pigment_network" source="manual" occluded="0" points="311.73,731.59;361.68,749.26;332.48,777.69;311.73,799.21;293.29,777.69;267.93,791.53;257.94,766.94;257.94,750.03;253.33,725.44;280.99,726.98" z_order="0">
+    </polygon>
+    <polygon label="pigment_network" source="manual" occluded="0" points="319.42,567.92;285.61,650.91;119.63,650.14;123.47,626.32;156.51,584.06;193.40,566.38;203.39,601.73;217.99,604.03;241.04,579.44;265.63,557.93" z_order="0">
+    </polygon>
+  </image>
+  <image id="1" name="DERM_156933.jpg" subset="default" task_id="1" width="1024" height="1024">
+    <polygon label="pigment_network" source="manual" occluded="0" points="652.91,705.42;676.35,727.93;704.48,726.05;735.43,735.43;716.67,791.69;666.98,834.82;621.03,832.01;597.59,805.75;642.60,769.18;642.60,726.05" z_order="0">
+    </polygon>
+    <polygon label="pigment_network" source="manual" occluded="0" points="555.39,142.80;709.17,209.38;746.68,290.02;678.20,293.80;676.40,247.80;647.30,218.80;447.60,324.70;426.90,261.90;456.90,213.10;519.80,162.50" z_order="0">
+    </polygon>
+    <polygon label="pigment_network" source="manual" occluded="0" points="539.45,791.69;541.32,819.82;474.60,894.00;419.42,888.27;410.05,861.08;383.79,840.45;380.04,814.19;392.23,800.13;440.10,812.30;486.90,787.90" z_order="0">
+    </polygon>
+    <polygon label="pigment_network" source="manual" occluded="0" points="791.69,314.40;847.95,323.78;962.35,458.81;947.35,554.45;907.96,647.28;853.58,697.92;815.13,672.60;883.58,549.76;882.65,481.31;794.50,382.90" z_order="0">
+    </polygon>
+    <polygon label="pigment_network" source="manual" occluded="0" points="296.15,388.97;348.55,385.76;384.90,413.56;284.38,615.68;233.05,604.98;212.73,568.62;252.30,510.88;238.40,465.96;254.44,425.33;286.52,406.08" z_order="0">
+    </polygon>
+  </image>
+  <image id="2" name="DERM_176012.jpg" subset="default" task_id="1" width="1024" height="1024">
+    <polygon label="pigment_network" source="manual" occluded="0" points="825.25,619.37;872.29,579.57;906.40,572.85;907.95,530.98;891.93,517.55;872.29,537.19;854.20,560.96;839.21,583.19;829.90,604.90;824.22,609.55" z_order="0">
+    </polygon>
+    <polygon label="pigment_network" source="manual" occluded="0" points="632.00,681.70;676.10,661.50;681.65,632.65;659.03,632.65;659.03,611.28;661.55,586.78;678.51,603.74;733.17,590.55;670.97,539.03;633.30,588.70" z_order="0">
+    </polygon>
+    <polygon label="pigment_network" source="manual" occluded="0" points="771.69,333.10;807.28,349.84;764.72,396.59;698.43,419.62;641.91,437.06;635.63,431.48;659.36,407.75;671.92,384.03;701.92,373.56;736.81,337.28" z_order="0">
+    </polygon>
+  </image>
+  <image id="3" name="DERM_182498.jpg" subset="default" task_id="1" width="1024" height="1024">
+    <polygon label="pigment_network" source="manual" occluded="0" points="778.87,158.01;800.38,169.96;837.42,203.42;889.41,214.18;884.03,230.91;863.12,254.81;830.25,265.56;795.60,255.41;760.95,241.07;751.39,181.91" z_order="0">
+    </polygon>
+  </image>
+  <image id="4" name="DERM_200671.jpg" subset="default" task_id="1" width="1024" height="1024">
+    <polygon label="pigment_network" source="manual" occluded="0" points="580.17,215.04;537.21,228.50;509.26,216.59;514.43,193.82;525.30,188.13;529.44,210.90;562.05,194.34;570.34,166.90;598.29,183.98;585.86,193.82" z_order="0">
+    </polygon>
+    <polygon label="pigment_network" source="manual" occluded="0" points="767.68,174.35;798.98,196.96;842.00,187.50;827.96,238.11;805.93,241.59;773.47,274.05;754.35,268.25;734.64,272.89;737.54,228.84;750.29,203.91" z_order="0">
+    </polygon>
+    <polygon label="pigment_network" source="manual" occluded="0" points="357.12,809.01;385.23,786.64;402.44,801.55;407.61,810.73;408.75,800.41;404.70,773.40;482.50,823.20;454.00,896.70;393.30,841.70;385.80,814.80" z_order="0">
+    </polygon>
+    <polygon label="pigment_network" source="manual" occluded="0" points="418.60,577.60;393.40,531.30;410.70,517.30;555.28,585.97;560.30,609.97;539.65,615.55;517.33,626.71;469.90,617.78;444.78,617.78;421.35,630.06" z_order="0">
+    </polygon>
+    <polygon label="pigment_network" source="manual" occluded="0" points="596.68,547.64;629.14,561.55;623.35,613.14;639.58,612.56;651.17,605.03;674.35,618.94;660.44,632.85;625.66,632.85;612.91,621.84;614.07,582.42" z_order="0">
+    </polygon>
+    <polygon label="pigment_network" source="manual" occluded="0" points="695.22,624.74;705.08,620.10;717.25,623.00;728.84,615.46;727.68,625.90;709.71,632.27;716.09,652.56;717.25,670.53;707.39,672.85;699.86,659.52" z_order="0">
+    </polygon>
+    <polygon label="pigment_network" source="manual" occluded="0" points="826.80,340.13;850.60,338.40;880.13,381.28;847.09,392.30;812.89,417.80;800.14,417.80;811.15,394.04;795.50,386.50;802.46,378.39;834.92,366.21" z_order="0">
+    </polygon>
+    <polygon label="pigment_network" source="manual" occluded="0" points="684.16,409.67;708.26,411.97;724.32,406.80;721.46,429.75;708.26,440.08;708.83,450.41;695.06,450.41;684.16,439.51;684.74,425.74;679.57,420.00" z_order="0">
+    </polygon>
+    <polygon label="pigment_network" source="manual" occluded="0" points="689.42,695.45;720.30,696.70;724.70,711.00;712.03,720.38;703.34,737.77;691.74,733.13;703.34,724.44;700.44,715.74;684.79,720.38;675.51,713.42" z_order="0">
+    </polygon>
+    <polygon label="pigment_network" source="manual" occluded="0" points="280.01,182.72;292.98,176.70;345.50,181.70;351.10,195.60;312.90,224.90;318.45,272.56;274.92,234.59;272.14,219.77;280.01,199.86;276.31,191.99" z_order="0">
+    </polygon>
+    <polygon label="pigment_network" source="manual" occluded="0" points="426.12,643.83;395.80,656.00;389.00,662.60;405.79,674.05;422.83,676.80;440.96,676.25;465.69,681.20;472.28,692.19;465.69,709.77;477.77,724.61;436.70,717.20;423.90,741.00;426.40,756.30;446.20,735.60;476.10,743.80;492.60,731.30;483.27,708.67;487.12,695.48;481.07,684.49;471.73,672.41;457.99,665.26;448.10,662.51;440.41,665.26;427.22,661.42;428.32,652.62" z_order="0">
+    </polygon>
+    <polygon label="pigment_network" source="manual" occluded="0" points="630.77,135.13;634.50,148.65;633.10,158.45;636.83,168.24;629.37,186.42;621.91,185.96;626.57,168.70;608.85,163.57;609.78,151.45;618.18,143.06" z_order="0">
+    </polygon>
+    <polygon label="pigment_network" source="manual" occluded="0" points="669.00,158.91;680.66,165.44;643.82,225.12;621.44,230.25;606.99,228.85;604.19,219.99;600.46,209.27;611.65,207.40;625.64,197.15;642.42,196.21" z_order="0">
+    </polygon>
+    <polygon label="pigment_network" source="manual" occluded="0" points="690.91,222.79;720.75,224.65;715.63,275.01;686.30,292.70;672.73,267.55;658.28,250.30;642.42,246.10;624.24,235.84;641.02,229.78;653.15,233.51" z_order="0">
+    </polygon>
+    <polygon label="pigment_network" source="manual" occluded="0" points="745.00,310.45;771.58,291.33;786.96,294.13;818.67,329.10;807.95,333.29;790.69,319.77;777.17,320.70;779.97,355.21;766.91,357.07;760.39,345.88" z_order="0">
+    </polygon>
+    <polygon label="pigment_network" source="manual" occluded="0" points="352.60,686.28;373.95,687.34;382.49,674.53;373.95,659.59;383.56,651.05;396.36,695.35;400.63,732.71;391.56,738.58;373.95,716.70;354.74,702.82" z_order="0">
+    </polygon>
+    <polygon label="pigment_network" source="manual" occluded="0" points="592.87,616.49;618.72,629.02;635.17,646.25;634.38,665.83;628.12,666.61;624.98,651.34;613.63,638.03;606.20,638.80;604.20,642.70;591.30,634.10" z_order="0">
+    </polygon>
+    <polygon label="pigment_network" source="manual" occluded="0" points="372.98,480.59;369.75,490.69;361.67,491.50;361.67,507.25;340.27,515.33;324.51,497.56;326.94,484.23;336.63,476.96;348.34,475.34;356.83,472.11" z_order="0">
+    </polygon>
+    <polygon label="pigment_network" source="manual" occluded="0" points="329.50,414.80;342.20,445.60;315.49,464.42;308.99,450.38;289.81,448.33;302.48,476.41;292.21,484.97;271.32,477.09;232.62,438.06;258.65,396.28" z_order="0">
+    </polygon>
+    <polygon label="pigment_network" source="manual" occluded="0" points="655.20,722.10;688.27,733.13;698.40,741.60;685.70,754.70;724.20,811.20;672.00,794.70;627.90,800.90;532.80,746.30;544.40,726.40;631.00,752.10" z_order="0">
+    </polygon>
+    <polygon label="pigment_network" source="manual" occluded="0" points="252.71,589.81;245.05,606.32;222.06,615.75;214.98,600.42;213.80,589.81;200.83,581.56;217.93,568.59;237.38,573.31;242.10,578.02;250.35,581.56" z_order="0">
+    </polygon>
+  </image>
+  <image id="5" name="DERM_223933.jpg" subset="default" task_id="1" width="1024" height="1024">
+    <polygon label="pigment_network" source="manual" occluded="0" points="663.93,462.87;660.19,478.92;599.21,528.66;576.75,550.59;513.63,536.68;511.49,582.68;561.77,632.96;615.20,597.10;700.30,483.20;690.70,450.60" z_order="0">
+    </polygon>
+  </image>
+  <image id="6" name="DERM_224968.jpg" subset="default" task_id="1" width="1024" height="1024">
+    <polygon label="pigment_network" source="manual" occluded="0" points="367.06,269.25;401.48,275.19;430.56,305.46;447.77,308.42;443.62,322.67;422.85,326.23;409.79,333.94;423.44,354.72;412.17,373.71;409.79,396.26;416.91,430.68;415.13,453.83;413.35,519.11;386.65,517.33;376.56,430.68;354.60,413.47;344.51,387.95;354.60,365.99;351.00,329.20;344.50,299.50" z_order="0">
+    </polygon>
+    <polygon label="pigment_network" source="manual" occluded="0" points="595.88,556.21;620.00,573.66;615.38,604.45;585.10,641.40;550.72,665.01;524.03,668.60;500.42,655.77;497.34,638.32;521.46,627.03;581.00,599.83" z_order="0">
+    </polygon>
+    <polygon label="pigment_network" source="manual" occluded="0" points="488.13,246.11;526.12,257.98;562.32,259.16;578.94,274.00;605.64,302.49;630.57,325.04;636.50,352.34;632.94,392.70;613.95,399.82;592.59,383.80;583.09,349.97;583.09,325.63;571.22,311.98;553.42,313.76;536.80,300.71;518.40,296.55;501.19,295.37;475.08,297.74;438.90,292.40;430.20,276.50;451.34,265.69;471.51,254.42" z_order="0">
+    </polygon>
+  </image>
+  <image id="7" name="DERM_234211.jpg" subset="default" task_id="1" width="1024" height="1024">
+    <polygon label="pigment_network" source="manual" occluded="0" points="554.04,818.23;569.15,823.80;588.25,842.89;611.33,847.67;643.16,851.65;679.00,834.10;681.40,814.20;648.70,825.40;633.60,815.80;600.20,809.50" z_order="0">
+    </polygon>
+    <polygon label="pigment_network" source="manual" occluded="0" points="714.50,494.90;822.65,599.22;807.64,631.48;782.05,650.94;749.23,639.26;743.67,613.68;744.22,591.98;734.21,580.30;668.40,519.70;683.40,499.20" z_order="0">
+    </polygon>
+    <polygon label="pigment_network" source="manual" occluded="0" points="418.31,501.69;381.48,524.05;349.91,483.28;349.26,455.66;374.90,443.82;410.42,454.35;424.23,460.92;436.72,475.39;442.00,488.50;430.10,499.10" z_order="0">
+    </polygon>
+    <polygon label="pigment_network" source="manual" occluded="0" points="752.29,700.34;769.18,706.15;778.15,721.46;775.51,735.18;766.01,753.13;744.37,759.47;727.48,756.30;723.78,738.35;729.59,720.40;743.84,703.51" z_order="0">
+    </polygon>
+  </image>
+  <image id="8" name="DERM_242134.jpg" subset="default" task_id="1" width="1024" height="1024">
+    <polygon label="pigment_network" source="manual" occluded="0" points="712.52,772.76;729.21,784.44;753.68,788.89;757.02,802.24;736.99,805.02;729.21,817.81;712.00,830.10;676.40,837.80;650.80,825.60;674.70,788.89" z_order="0">
+    </polygon>
+    <polygon label="pigment_network" source="manual" occluded="0" points="506.50,591.00;552.20,563.50;595.47,524.07;636.40,531.94;666.60,544.90;681.27,567.36;700.95,574.45;735.58,580.75;737.16,606.72;732.44,646.87;738.73,676.78;793.84,664.97;821.39,618.53;837.13,583.11;801.71,568.94;776.52,553.19;750.54,535.88;713.54,541.39;713.54,528.79;770.22,505.96;765.50,476.05;735.58,471.33;702.52,470.54;682.06,442.20;639.55,434.33;589.40,418.00;528.10,447.40;520.20,470.30;491.60,482.30;450.60,557.90" z_order="0">
+    </polygon>
+    <polygon label="pigment_network" source="manual" occluded="0" points="772.10,679.30;791.10,693.10;811.30,723.10;788.64,736.89;775.70,753.36;762.76,755.12;736.30,746.89;722.78,729.25;733.36,713.96;746.30,692.79" z_order="0">
+    </polygon>
+    <polygon label="pigment_network" source="manual" occluded="0" points="594.90,803.90;590.40,751.00;546.40,721.70;502.90,723.70;467.60,753.60;487.70,768.90;489.30,795.20;520.90,819.00;638.70,835.20;647.50,798.60" z_order="0">
+    </polygon>
+    <polygon label="pigment_network" source="manual" occluded="0" points="439.60,568.94;466.37,590.19;478.96,579.96;500.22,602.00;500.22,627.19;488.41,640.57;496.28,658.68;493.13,687.02;475.81,689.38;453.77,690.16;456.92,710.63;451.20,725.10;439.60,716.90;426.22,702.76;402.61,699.61;419.93,687.02;414.41,678.36;400.25,676.78;382.93,676.78;397.88,664.97;402.61,647.66;414.41,636.64;412.05,627.19;400.25,635.06;400.25,635.06;387.70,613.80;392.37,584.68;408.12,573.66;424.65,576.81;432.52,570.51" z_order="0">
+    </polygon>
+  </image>
+  <image id="9" name="DERM_247019.jpg" subset="default" task_id="1" width="1024" height="1024">
+    <polygon label="pigment_network" source="manual" occluded="0" points="223.48,441.51;245.63,446.05;256.71,467.19;232.04,492.37;231.03,504.96;207.37,513.52;197.29,479.28;192.76,460.14;200.32,449.07;211.39,441.01" z_order="0">
+    </polygon>
+    <polygon label="pigment_network" source="manual" occluded="0" points="311.33,488.42;284.11,512.19;254.58,505.29;238.10,487.66;261.87,472.32;266.09,459.67;291.01,448.17;312.40,441.40;315.93,461.97;312.48,476.15" z_order="0">
+    </polygon>
+  </image>
+  <image id="10" name="DERM_250097.jpg" subset="default" task_id="1" width="1024" height="1024">
+    <polygon label="pigment_network" source="manual" occluded="0" points="671.90,688.00;718.66,694.54;687.96,765.44;600.26,795.40;472.35,795.40;455.54,774.94;352.48,715.01;353.94,676.27;411.68,671.15;476.00,746.43" z_order="0">
+    </polygon>
+    <polygon label="pigment_network" source="manual" occluded="0" points="885.38,583.30;874.24,547.26;877.40,495.50;849.50,454.80;806.09,494.84;777.26,532.84;810.02,550.54;810.02,574.78;760.22,614.75;800.19,674.38" z_order="0">
+    </polygon>
+    <polygon label="pigment_network" source="manual" occluded="0" points="422.71,539.29;396.16,593.54;259.95,565.84;250.71,538.14;264.57,502.35;298.04,483.88;345.37,487.35;349.98,540.44;369.61,515.05;406.55,496.58" z_order="0">
+    </polygon>
+    <polygon label="pigment_network" source="manual" occluded="0" points="435.80,395.60;543.25,387.56;690.89,394.87;711.35,484.77;615.60,499.39;568.83,505.24;516.20,492.08;430.69,492.08;378.06,448.96;383.91,424.11" z_order="0">
+    </polygon>
+  </image>
+  <image id="11" name="DERM_254254.jpg" subset="default" task_id="1" width="1024" height="1024">
+    <polygon label="pigment_network" source="manual" occluded="0" points="547.61,576.46;499.09,559.92;479.24,541.91;430.50,496.10;463.81,480.90;493.21,473.91;518.94,466.93;532.17,435.69;568.19,455.90;574.81,499.64" z_order="0">
+    </polygon>
+    <polygon label="pigment_network" source="manual" occluded="0" points="424.84,428.50;457.00,417.53;488.43,405.11;514.01,382.45;505.24,358.33;473.08,358.33;452.61,353.21;440.92,375.87;409.49,387.56;399.99,421.92" z_order="0">
+    </polygon>
+  </image>
+  <image id="12" name="DERM_262908.jpg" subset="default" task_id="1" width="1024" height="1024">
+    <polygon label="pigment_network" source="manual" occluded="0" points="881.27,454.96;927.48,482.69;955.21,481.67;963.43,553.56;942.89,585.39;905.91,584.37;856.62,568.96;850.46,539.18;871.00,522.75;869.97,481.67" z_order="0">
+    </polygon>
+    <polygon label="pigment_network" source="manual" occluded="0" points="741.96,287.61;781.09,295.07;814.16,290.41;843.97,313.70;857.01,343.51;873.77,378.44;869.12,405.92;837.91,383.56;816.02,353.75;758.73,331.40" z_order="0">
+    </polygon>
+  </image>
+  <image id="13" name="DERM_269979.jpg" subset="default" task_id="1" width="1024" height="1024">
+    <polygon label="pigment_network" source="manual" occluded="0" points="456.59,488.99;536.04,479.13;543.43,442.18;561.90,413.85;550.82,389.22;526.18,399.07;481.23,416.93;449.20,412.60;409.80,396.60;404.24,442.18" z_order="0">
+    </polygon>
+    <polygon label="pigment_network" source="manual" occluded="0" points="421.49,679.90;368.53,678.67;341.43,690.98;358.06,726.70;388.23,755.03;416.56,773.51;462.13,780.28;496.62,779.67;497.85,750.72;466.45,724.86" z_order="0">
+    </polygon>
+    <polygon label="pigment_network" source="manual" occluded="0" points="401.58,539.75;388.61,594.39;388.61,674.95;334.90,655.51;342.31,630.50;349.72,599.02;313.60,585.13;332.12,561.97;352.50,546.23;377.50,524.93" z_order="0">
+    </polygon>
+    <polygon label="pigment_network" source="manual" occluded="0" points="590.50,706.44;624.76,674.95;634.02,633.28;667.36,624.02;674.77,564.75;639.58,547.16;609.94,580.49;591.42,609.20;575.68,652.73;563.64,674.95" z_order="0">
+    </polygon>
+  </image>
+  <image id="14" name="DERM_273518.jpg" subset="default" task_id="1" width="1024" height="1024">
+    <polygon label="pigment_network" source="manual" occluded="0" points="488.93,338.86;513.75,372.63;513.75,395.14;503.60,408.10;469.88,407.84;455.20,397.20;440.43,376.67;457.18,355.89;458.91,346.07;472.19,341.45" z_order="0">
+    </polygon>
+  </image>
+  <image id="15" name="DERM_279432.jpg" subset="default" task_id="1" width="1024" height="1024">
+    <polygon label="pigment_network" source="manual" occluded="0" points="456.60,435.76;450.97,471.91;428.20,494.44;411.54,484.58;416.70,471.44;413.41,455.01;424.21,445.62;432.66,432.47;446.51,432.71;454.26,431.30" z_order="0">
+    </polygon>
+  </image>
+  <image id="16" name="DERM_340483.jpg" subset="default" task_id="1" width="1024" height="1024">
+    <polygon label="pigment_network" source="manual" occluded="0" points="832.93,639.69;874.70,716.20;770.68,758.85;756.45,747.29;722.66,788.20;662.19,787.31;632.00,706.40;664.86,667.26;736.89,654.81;804.47,624.57" z_order="0">
+    </polygon>
+    <polygon label="pigment_network" source="manual" occluded="0" points="546.58,303.54;548.36,342.67;489.67,367.57;482.55,421.81;509.23,505.41;456.76,492.96;407.85,420.04;414.97,374.68;456.76,338.22;478.11,305.32" z_order="0">
+    </polygon>
+    <polygon label="pigment_network" source="manual" occluded="0" points="565.26,294.65;630.17,294.65;701.32,309.76;765.35,299.09;801.81,266.19;729.77,284.86;719.10,248.40;639.07,229.73;567.03,252.85;544.80,278.64" z_order="0">
+    </polygon>
+    <polygon label="pigment_network" source="manual" occluded="0" points="788.47,289.31;840.93,278.64;915.63,313.32;914.74,371.12;873.84,444.05;815.14,425.37;800.92,390.69;784.02,359.56;761.79,335.55;766.23,307.99" z_order="0">
+    </polygon>
+    <polygon label="pigment_network" source="manual" occluded="0" points="879.17,452.94;906.74,500.07;895.18,522.30;903.18,531.20;944.10,528.50;947.60,624.60;902.29,672.59;834.71,633.46;860.50,561.43;832.04,521.41" z_order="0">
+    </polygon>
+    <polygon label="pigment_network" source="manual" occluded="0" points="627.51,705.50;598.16,786.42;437.20,787.31;379.40,731.29;388.29,663.70;340.27,599.67;441.65,587.22;441.65,587.22;531.46,661.03;561.70,688.60" z_order="0">
+    </polygon>
+    <polygon label="pigment_network" source="manual" occluded="0" points="388.29,478.73;430.97,476.95;489.67,516.08;462.99,542.76;467.43,567.66;427.42,585.44;388.29,585.44;363.39,560.54;362.50,526.75;374.06,494.74" z_order="0">
+    </polygon>
+  </image>
+  <image id="17" name="DERM_341918.jpg" subset="default" task_id="1" width="1024" height="1024">
+    <polygon label="pigment_network" source="manual" occluded="0" points="352.06,560.55;412.82,526.37;411.30,480.04;371.81,465.61;351.30,483.80;320.20,461.10;287.50,479.28;250.28,527.89;287.50,541.56;326.24,557.51" z_order="0">
+    </polygon>
+  </image>
+  <image id="18" name="DERM_359415.jpg" subset="default" task_id="1" width="1024" height="1024">
+    <polygon label="pigment_network" source="manual" occluded="0" points="622.39,134.51;621.35,206.32;710.84,328.08;751.43,369.71;728.54,403.01;626.55,361.38;587.00,290.61;516.24,226.09;522.48,174.06;553.70,134.51" z_order="0">
+    </polygon>
+    <polygon label="pigment_network" source="manual" occluded="0" points="730.62,413.42;768.08,450.88;713.97,544.54;626.55,644.45;596.37,598.66;597.41,550.79;597.41,515.40;626.55,497.71;647.36,465.45;703.56,446.72" z_order="0">
+    </polygon>
+    <polygon label="pigment_network" source="manual" occluded="0" points="390.31,596.58;479.81,642.37;474.61,705.85;526.64,714.18;528.72,810.96;464.20,803.67;363.25,767.25;276.88,751.64;272.70,665.30;235.25,567.44" z_order="0">
+    </polygon>
+  </image>
+  <image id="19" name="DERM_367273.jpg" subset="default" task_id="1" width="1024" height="1024">
+    <polygon label="pigment_network" source="manual" occluded="0" points="122.17,337.51;158.54,366.40;156.40,427.37;236.63,553.61;231.28,583.56;168.17,580.35;170.31,545.05;83.65,468.03;79.37,416.68;80.44,352.49" z_order="0">
+    </polygon>
+    <polygon label="pigment_network" source="manual" occluded="0" points="241.98,589.98;286.91,627.42;325.42,699.10;335.05,755.80;297.61,795.38;259.10,759.01;262.31,711.94;267.66,680.91;220.59,643.47;205.61,596.40" z_order="0">
+    </polygon>
+    <polygon label="pigment_network" source="manual" occluded="0" points="404.59,783.61;467.70,810.36;492.31,836.03;539.38,854.22;550.08,811.43;588.59,793.24;643.10,895.90;480.54,895.94;413.15,853.15;376.77,806.08" z_order="0">
+    </polygon>
+  </image>
+  <image id="20" name="DERM_380045.jpg" subset="default" task_id="1" width="1024" height="1024">
+    <polygon label="pigment_network" source="manual" occluded="0" points="801.20,217.20;869.70,239.00;913.80,292.50;888.90,354.10;903.30,422.60;869.00,443.80;833.50,415.20;857.81,357.26;837.88,337.96;748.20,243.30" z_order="0">
+    </polygon>
+    <polygon label="pigment_network" source="manual" occluded="0" points="845.36,445.68;845.36,445.68;880.22,458.75;867.15,496.73;831.66,511.06;814.22,498.60;801.77,506.70;794.30,552.15;744.49,524.13;746.40,482.40" z_order="0">
+    </polygon>
+    <polygon label="pigment_network" source="manual" occluded="0" points="758.81,565.85;728.92,614.42;692.81,611.92;672.88,583.28;672.88,547.79;668.52,516.04;679.70,466.80;704.60,467.50;726.43,521.02;754.45,533.47" z_order="0">
+    </polygon>
+    <polygon label="pigment_network" source="manual" occluded="0" points="706.50,298.70;689.07,332.98;702.15,392.75;687.20,462.49;646.73,461.87;627.43,436.34;608.13,410.81;634.28,366.60;634.90,304.30;663.50,290.00" z_order="0">
+    </polygon>
+  </image>
+  <image id="21" name="DERM_382083.jpg" subset="default" task_id="1" width="1024" height="1024">
+    <polygon label="pigment_network" source="manual" occluded="0" points="407.01,520.40;432.54,536.58;428.80,560.87;415.73,578.30;412.62,598.23;382.11,584.53;339.77,580.17;332.29,560.24;359.07,545.92;383.97,542.19" z_order="0">
+    </polygon>
+    <polygon label="pigment_network" source="manual" occluded="0" points="379.62,362.24;413.24,392.75;437.52,426.38;438.77,465.60;435.03,493.62;404.52,514.17;386.46,510.43;370.90,467.47;378.30,415.70;345.99,379.05" z_order="0">
+    </polygon>
+    <polygon label="pigment_network" source="manual" occluded="0" points="317.97,579.55;300.54,599.47;270.65,599.47;250.73,584.53;223.95,583.91;223.95,568.34;252.00,549.70;270.70,540.90;298.67,558.38;317.35,563.98" z_order="0">
+    </polygon>
+    <polygon label="pigment_network" source="manual" occluded="0" points="340.39,375.94;308.63,379.05;280.61,351.66;262.60,377.80;213.99,372.83;187.22,363.49;194.69,316.79;220.84,298.73;268.16,324.26;316.70,315.50" z_order="0">
+    </polygon>
+    <polygon label="pigment_network" source="manual" occluded="0" points="239.52,382.17;243.88,430.11;234.54,452.53;281.86,527.24;227.10,560.90;195.31,506.07;200.29,462.49;180.99,433.22;174.76,398.98;195.31,369.09" z_order="0">
+    </polygon>
+  </image>
+  <image id="22" name="DERM_386675.jpg" subset="default" task_id="1" width="1024" height="1024">
+    <polygon label="pigment_network" source="manual" occluded="0" points="219.00,524.10;236.41,578.30;276.88,612.55;342.26,620.64;405.77,610.06;425.69,627.49;414.48,653.02;207.76,679.79;126.82,580.17;156.08,532.85" z_order="0">
+    </polygon>
+    <polygon label="pigment_network" source="manual" occluded="0" points="397.67,677.30;349.73,697.85;386.46,745.79;474.88,771.94;536.52,752.64;540.26,732.10;561.43,720.27;544.62,688.51;476.75,727.11;433.16,689.76" z_order="0">
+    </polygon>
+    <polygon label="pigment_network" source="manual" occluded="0" points="567.03,690.38;565.79,737.08;603.77,750.15;631.16,722.76;739.51,697.23;814.22,667.96;831.66,676.68;930.04,575.81;892.68,527.24;647.98,603.21" z_order="0">
+    </polygon>
+    <polygon label="pigment_network" source="manual" occluded="0" points="870.26,489.89;921.94,502.34;968.64,467.47;962.41,429.49;898.90,347.30;869.02,359.75;881.47,402.09;894.54,441.94;911.40,466.20;888.32,469.96" z_order="0">
+    </polygon>
+    <polygon label="pigment_network" source="manual" occluded="0" points="865.28,318.04;934.39,292.51;915.71,268.85;881.47,272.58;878.98,258.88;830.41,225.26;778.11,224.64;744.49,240.20;748.22,271.34;802.39,246.43" z_order="0">
+    </polygon>
+    <polygon label="pigment_network" source="manual" occluded="0" points="751.33,222.15;721.45,250.79;682.22,248.92;635.52,215.30;613.73,199.73;561.40,168.60;587.00,150.50;639.90,177.90;684.10,179.20;730.17,212.81" z_order="0">
+    </polygon>
+    <polygon label="pigment_network" source="manual" occluded="0" points="478.62,179.81;481.11,204.71;458.07,245.19;414.48,239.58;413.24,273.20;384.60,325.51;292.44,274.45;317.35,240.83;386.46,213.43;432.54,189.77" z_order="0">
+    </polygon>
+    <polygon label="pigment_network" source="manual" occluded="0" points="286.22,262.62;289.95,286.28;264.43,298.11;202.78,306.20;206.52,289.39;217.10,277.56;227.69,268.85;239.52,271.34;255.71,268.85;266.29,257.64" z_order="0">
+    </polygon>
+    <polygon label="pigment_network" source="manual" occluded="0" points="212.75,377.81;216.48,425.75;209.01,486.15;200.29,502.34;136.78,513.55;131.18,485.53;151.10,444.43;147.99,398.36;140.52,353.53;189.09,312.43" z_order="0">
+    </polygon>
+  </image>
+  <image id="23" name="DERM_387482.jpg" subset="default" task_id="1" width="1024" height="1024">
+    <polygon label="pigment_network" source="manual" occluded="0" points="644.53,600.06;574.32,629.31;510.79,652.72;492.40,628.48;520.82,596.72;547.57,567.46;594.38,565.79;644.53,561.61;680.50,568.30;679.60,587.50" z_order="0">
+    </polygon>
+  </image>
+  <image id="24" name="DERM_404014.jpg" subset="default" task_id="1" width="1024" height="1024">
+    <polygon label="pigment_network" source="manual" occluded="0" points="536.70,466.90;524.10,507.50;627.50,633.00;721.60,505.90;713.00,399.13;649.53,322.78;626.56,272.02;597.75,215.16;487.68,162.71;339.39,168.64;290.16,221.18;337.61,301.68;298.71,352.44;237.62,383.88;237.62,424.47;325.75,470.22;341.85,537.25;320.70,578.70;420.65,671.05;559.62,727.83;624.02,646.56;463.95,430.40;479.97,394.81;536.74,411.75;547.76,447.34" z_order="0">
+    </polygon>
+  </image>
+  <image id="25" name="DERM_407839.jpg" subset="default" task_id="1" width="1024" height="1024">
+    <polygon label="pigment_network" source="manual" occluded="0" points="388.45,507.59;422.43,451.67;480.80,451.60;496.92,499.12;549.54,500.73;531.74,550.72;527.42,587.25;481.75,621.90;445.23,614.36;415.57,563.52;384.30,533.78;330.92,543.18;307.95,605.80;397.77,678.76;505.39,706.64;605.47,685.46;649.53,655.04;622.33,614.36;692.70,556.70;628.20,427.00;513.90,374.50;452.00,394.80;377.40,360.10;267.30,418.50;310.50,488.90" z_order="0">
+    </polygon>
+  </image>
+  <image id="26" name="DERM_410788.jpg" subset="default" task_id="1" width="1024" height="1024">
+    <polygon label="pigment_network" source="manual" occluded="0" points="433.60,283.60;494.40,316.70;537.10,305.20;591.24,327.70;594.12,295.11;569.20,274.50;561.05,251.02;527.02,226.58;501.14,227.06;456.09,244.31" z_order="0">
+    </polygon>
+  </image>
+  <image id="27" name="DERM_423964.jpg" subset="default" task_id="1" width="1024" height="1024">
+    <polygon label="pigment_network" source="manual" occluded="0" points="647.09,560.59;655.87,573.26;642.22,611.30;624.66,624.95;601.25,642.51;585.65,644.46;564.19,633.73;577.85,613.25;597.35,603.50;599.30,578.14" z_order="0">
+    </polygon>
+    <polygon label="pigment_network" source="manual" occluded="0" points="551.52,293.37;585.65,289.46;589.55,275.81;587.60,257.28;572.97,246.55;556.39,234.85;538.84,235.82;525.18,254.35;534.94,262.16;534.94,280.69" z_order="0">
+    </polygon>
+    <polygon label="pigment_network" source="manual" occluded="0" points="481.16,687.07;517.02,722.93;481.16,741.84;455.73,747.71;467.47,756.84;440.73,807.70;413.35,808.35;389.88,788.14;403.57,752.93;443.34,743.80" z_order="0">
+    </polygon>
+  </image>
+  <image id="28" name="DERM_426693.jpg" subset="default" task_id="1" width="1024" height="1024">
+    <polygon label="pigment_network" source="manual" occluded="0" points="603.10,547.60;643.60,461.50;616.10,394.30;538.80,308.10;412.60,268.40;464.80,226.10;589.80,233.20;684.59,362.36;689.81,418.44;707.42,485.59;708.72,533.19;655.90,596.44;623.96,614.04;509.20,612.74;393.79,610.78;336.41,586.66;346.84,559.27;302.50,538.41;335.11,401.48;332.50,346.71;393.80,277.60;440.80,308.90;410.70,373.40;396.40,468.00;491.60,543.70" z_order="0">
+    </polygon>
+  </image>
+  <image id="29" name="DERM_439754.jpg" subset="default" task_id="1" width="1024" height="1024">
+    <polygon label="pigment_network" source="manual" occluded="0" points="378.90,571.88;311.60,592.91;291.62,584.50;293.72,569.77;311.60,554.00;289.52,535.07;303.19,504.57;351.56,519.30;393.63,491.95;422.02,512.99" z_order="0">
+    </polygon>
+    <polygon label="pigment_network" source="manual" occluded="0" points="387.32,451.99;400.99,483.54;426.23,520.35;451.47,512.99;510.36,503.52;515.62,477.23;491.43,463.56;457.78,462.51;438.85,453.04;437.80,428.86" z_order="0">
+    </polygon>
+    <polygon label="pigment_network" source="manual" occluded="0" points="517.72,483.54;530.34,467.77;553.47,453.04;599.75,454.10;631.29,456.20;635.50,466.72;607.11,487.75;557.70,516.10;540.90,497.20;517.72,506.68" z_order="0">
+    </polygon>
+    <polygon label="pigment_network" source="manual" occluded="0" points="346.84,611.07;379.46,639.99;389.10,668.90;399.48,695.59;428.39,717.83;421.00,757.10;372.80,769.70;328.30,730.44;280.11,699.30;274.92,621.45" z_order="0">
+    </polygon>
+  </image>
+  <image id="30" name="DERM_461896.jpg" subset="default" task_id="1" width="1024" height="1024">
+    <polygon label="pigment_network" source="manual" occluded="0" points="510.70,442.70;455.82,445.00;403.18,450.93;383.17,496.90;397.25,538.42;427.65,568.07;468.43,572.52;520.32,587.35;524.03,560.66;551.46,531.00;529.22,488.00;532.20,445.70;587.05,428.69;636.73,450.93;631.54,551.76;571.48,569.55;564.81,627.38;485.48,614.78;397.99,634.06;340.90,557.70;312.00,488.00;379.50,391.60;426.90,380.50;474.40,333.00;535.15,384.94" z_order="0">
+    </polygon>
+  </image>
+  <image id="31" name="DERM_473708.jpg" subset="default" task_id="1" width="1024" height="1024">
+    <polygon label="pigment_network" source="manual" occluded="0" points="405.60,725.60;485.20,747.20;544.76,742.14;536.16,773.70;521.10,789.48;494.56,790.20;489.54,828.92;425.70,826.10;399.89,782.31;371.20,759.35" z_order="0">
+    </polygon>
+  </image>
+  <image id="32" name="DERM_475918.jpg" subset="default" task_id="1" width="1024" height="1024">
+    <polygon label="pigment_network" source="manual" occluded="0" points="548.43,468.05;566.59,472.42;573.65,487.55;570.96,503.68;558.85,520.49;544.73,527.89;530.95,523.18;545.41,511.75;554.15,492.93;542.72,479.48" z_order="0">
+    </polygon>
+    <polygon label="pigment_network" source="manual" occluded="0" points="516.49,456.62;517.17,443.51;513.13,438.13;504.05,430.40;501.70,438.13;503.05,445.52;495.65,453.93;485.90,455.61;498.00,462.00;489.93,473.43" z_order="0">
+    </polygon>
+  </image>
+  <image id="33" name="DERM_495667.jpg" subset="default" task_id="1" width="1024" height="1024">
+    <polygon label="pigment_network" source="manual" occluded="0" points="549.33,641.44;505.62,673.44;483.77,680.47;482.21,687.49;496.26,710.13;472.84,720.28;448.64,708.57;423.67,717.16;401.03,690.62;406.49,664.08;383.86,636.76;332.34,635.98;326.09,613.34;302.68,623.49;218.38,546.99;237.90,502.50;215.26,451.77;244.92,432.25;241.79,422.10;209.01,418.20;178.57,373.71;182.47,354.98;236.33,352.63;249.60,293.31;308.92,290.97;305.02,236.33;354.20,227.74;404.93,233.99;424.45,253.50;456.45,255.84;466.60,228.52;496.26,231.65;521.24,245.70;543.87,230.09;600.07,230.09;611.78,241.01;684.37,232.43;714.81,241.79;738.23,274.58;745.26,292.53;785.84,297.99;792.87,325.31;825.65,348.73;828.78,366.68;860.00,369.81;874.05,417.42;870.93,445.52;867.02,450.20;884.98,481.43;897.47,508.75;913.86,525.92;910.73,537.63;861.56,545.43;861.56,566.51;844.39,614.12;824.87,639.10;774.14,653.93;747.60,657.83;746.04,675.79;753.06,704.67;683.59,739.01;633.64,729.64;573.53,722.62;532.16,720.28;495.48,698.42;532.20,657.80;585.24,626.61;683.59,596.17;700.76,562.60;691.40,504.84;662.52,469.72;626.61,447.86;610.22,445.52;566.51,458.01;547.77,486.89;535.29,498.60;527.48,521.24;529.04,543.09;540.75,591.49;571.97,618.81" z_order="0">
+    </polygon>
+  </image>
+  <image id="34" name="DERM_115679.jpg" subset="default" task_id="2" width="1024" height="1024">
+    <polygon label="pigment_network" source="manual" occluded="0" points="634.23,421.14;786.52,512.97;797.35,546.62;690.69,705.75;597.20,749.70;536.20,724.00;457.40,655.60;437.50,559.20;546.90,461.10;600.60,414.90" z_order="0">
+    </polygon>
+  </image>
+  <image id="35" name="DERM_162457.jpg" subset="default" task_id="2" width="1024" height="1024">
+    <polygon label="pigment_network" source="manual" occluded="0" points="558.91,308.05;591.32,339.52;604.94,377.56;604.94,437.21;580.52,423.12;573.94,411.38;575.82,396.82;568.30,376.62;525.09,370.51;533.55,336.23" z_order="0">
+    </polygon>
+    <polygon label="pigment_network" source="manual" occluded="0" points="479.30,281.90;499.90,306.60;489.39,337.17;493.15,356.89;485.17,364.41;480.10,379.00;443.90,413.50;409.10,384.40;411.50,337.00;427.10,306.50" z_order="0">
+    </polygon>
+    <polygon label="pigment_network" source="manual" occluded="0" points="544.35,473.38;535.42,487.00;452.29,472.44;429.27,442.38;460.27,406.68;482.82,428.76;500.20,440.03;511.00,457.88;524.15,467.27;533.55,470.56" z_order="0">
+    </polygon>
+  </image>
+  <image id="36" name="DERM_184540.jpg" subset="default" task_id="2" width="1024" height="1024">
+    <polygon label="pigment_network" source="manual" occluded="0" points="13.64,358.06;73.38,376.93;91.20,396.84;141.51,445.06;139.42,478.60;139.42,508.99;220.12,564.55;290.35,624.29;292.45,673.55;251.57,635.82;208.59,598.09;155.80,623.70;116.40,577.70;85.96,525.76;84.91,440.86" z_order="0">
+    </polygon>
+    <polygon label="pigment_network" source="manual" occluded="0" points="68.40,243.10;125.50,225.30;233.75,328.71;253.66,370.64;285.11,405.23;351.14,472.31;390.97,533.10;427.70,571.20;484.30,610.00;704.40,788.20;414.03,671.46;351.14,621.15;320.75,557.21;276.72,513.19;229.00,462.90" z_order="0">
+    </polygon>
+    <polygon label="pigment_network" source="manual" occluded="0" points="157.10,224.80;241.60,225.10;433.95,369.59;476.92,408.37;537.71,471.26;588.02,540.44;663.49,610.66;766.21,708.14;786.12,795.14;749.44,777.32;676.07,728.06;636.24,656.78;570.21,645.25;527.23,582.36;467.49,501.66" z_order="0">
+    </polygon>
+    <polygon label="pigment_network" source="manual" occluded="0" points="387.60,281.70;440.70,266.40;742.10,511.09;760.97,478.60;816.52,485.93;853.21,544.63;905.61,580.27;902.47,603.33;887.79,610.66;867.70,619.90;886.40,660.40;940.80,800.60;802.80,695.50;762.30,611.40;724.30,603.30" z_order="0">
+    </polygon>
+    <polygon label="pigment_network" source="manual" occluded="0" points="29.17,558.94;255.76,791.08;187.64,798.03;136.21,784.13;151.50,742.43;113.97,720.19;70.88,670.14;27.78,635.39;27.78,618.71;16.66,583.96" z_order="0">
+    </polygon>
+  </image>
+  <image id="37" name="DERM_195022.jpg" subset="default" task_id="2" width="1024" height="1024">
+    <polygon label="pigment_network" source="manual" occluded="0" points="393.00,376.90;426.20,374.00;453.50,431.80;450.65,468.72;432.10,489.23;412.60,501.00;375.50,501.90;378.40,479.50;429.70,458.70;426.24,431.61" z_order="0">
+    </polygon>
+  </image>
+  <image id="38" name="DERM_326642.jpg" subset="default" task_id="2" width="1024" height="1024">
+    <polygon label="pigment_network" source="manual" occluded="0" points="733.23,289.47;766.95,317.72;808.87,313.16;869.94,348.71;952.50,423.40;948.32,485.42;979.30,537.37;947.20,592.80;824.10,496.20;727.76,345.97" z_order="0">
+    </polygon>
+    <polygon label="pigment_network" source="manual" occluded="0" points="240.30,711.10;280.20,668.40;244.90,531.50;205.93,488.32;139.57,452.51;91.00,500.50;106.40,555.60;75.40,587.90;109.30,627.10;181.10,638.00" z_order="0">
+    </polygon>
+    <polygon label="pigment_network" source="manual" occluded="0" points="291.06,479.21;348.42,498.62;417.40,522.40;409.40,465.50;475.50,529.51;502.86,573.63;456.97,558.63;393.43,555.10;335.19,536.57;287.53,504.80" z_order="0">
+    </polygon>
+    <polygon label="pigment_network" source="manual" occluded="0" points="355.08,570.83;353.14,619.27;287.27,626.05;353.14,699.68;364.77,683.21;365.74,642.52;454.87,735.52;538.18,715.18;537.21,613.46;465.52,567.92" z_order="0">
+    </polygon>
+    <polygon label="pigment_network" source="manual" occluded="0" points="512.99,487.51;615.69,557.27;637.97,539.83;630.22,516.58;598.25,484.61;553.68,475.89;546.90,453.61;525.59,469.11;512.03,469.11;508.15,476.86" z_order="0">
+    </polygon>
+    <polygon label="pigment_network" source="manual" occluded="0" points="891.79,703.55;940.23,736.49;972.20,789.78;791.04,789.78;808.47,753.93;825.91,732.62;845.29,712.27;863.69,712.27;864.66,701.62;880.16,699.68" z_order="0">
+    </polygon>
+  </image>
+  <image id="39" name="DERM_361101.jpg" subset="default" task_id="2" width="1024" height="1024">
+    <polygon label="pigment_network" source="manual" occluded="0" points="333.42,505.68;372.10,454.00;499.70,393.00;603.90,424.70;771.14,541.87;894.69,495.09;964.40,551.57;805.60,657.30;537.00,760.20;376.66,645.12" z_order="0">
+    </polygon>
+  </image>
+  <image id="40" name="DERM_423995.jpg" subset="default" task_id="2" width="1024" height="1024">
+    <polygon label="pigment_network" source="manual" occluded="0" points="552.52,685.08;592.10,757.50;564.10,755.57;565.07,780.67;529.35,755.57;506.17,772.95;488.79,758.46;488.79,740.12;480.10,713.08;513.90,703.43" z_order="0">
+    </polygon>
+  </image>
+  <image id="41" name="DERM_440781.jpg" subset="default" task_id="2" width="1024" height="1024">
+    <polygon label="pigment_network" source="manual" occluded="0" points="712.94,442.18;747.38,459.17;774.01,482.58;801.56,483.96;827.27,490.39;847.47,484.42;865.38,511.97;809.36,526.20;753.80,500.03;708.81,462.84" z_order="0">
+    </polygon>
+  </image>
+  <image id="42" name="DERM_460518.jpg" subset="default" task_id="2" width="1024" height="1024">
+    <polygon label="pigment_network" source="manual" occluded="0" points="507.83,478.57;464.60,483.90;459.86,524.76;398.87,515.88;359.20,500.48;354.46,455.48;387.03,431.79;405.98,408.11;442.69,408.11;471.11,403.96" z_order="0">
+    </polygon>
+    <polygon label="pigment_network" source="manual" occluded="0" points="760.22,412.60;832.49,461.61;825.76,483.04;829.43,503.26;837.40,518.60;818.41,530.21;744.29,522.86;731.43,497.13;729.59,479.37;743.68,446.91" z_order="0">
+    </polygon>
+  </image>
+  <image id="43" name="DERM_214833.jpg" subset="default" task_id="3" width="1024" height="1024">
+    <polygon label="pigment_network" source="manual" occluded="0" points="172.40,385.60;86.24,420.26;82.20,473.12;53.92,523.96;80.18,562.01;101.39,561.67;103.41,530.36;118.56,510.83;120.58,494.33;151.22,478.51" z_order="0">
+    </polygon>
+    <polygon label="pigment_network" source="manual" occluded="0" points="468.57,139.10;494.94,175.90;537.26,217.60;594.30,228.64;590.62,254.40;535.42,278.93;494.94,250.72;445.26,243.36;415.21,202.88;433.00,160.56" z_order="0">
+    </polygon>
+    <polygon label="pigment_network" source="manual" occluded="0" points="320.40,160.70;291.30,133.70;241.80,133.69;151.09,257.69;224.32,330.93;307.54,244.38;401.17,188.62;413.65,151.17;392.43,134.52;330.80,134.10" z_order="0">
+    </polygon>
+    <polygon label="pigment_network" source="manual" occluded="0" points="613.98,242.80;735.30,347.00;746.84,399.93;703.16,569.81;647.95,542.51;636.42,490.33;621.86,411.46;598.81,327.74;603.66,298.01;604.27,262.21" z_order="0">
+    </polygon>
+  </image>
+  <image id="44" name="DERM_244584.jpg" subset="default" task_id="3" width="1024" height="1024">
+    <polygon label="pigment_network" source="manual" occluded="0" points="636.79,845.21;657.39,790.70;653.15,761.02;639.22,727.10;613.17,714.99;593.79,715.59;589.55,738.00;607.12,773.74;598.64,820.38;595.61,863.38" z_order="0">
+    </polygon>
+    <polygon label="pigment_network" source="manual" occluded="0" points="539.89,815.53;558.66,817.35;570.78,830.67;565.32,839.15;558.06,846.42;543.52,848.84;527.17,846.42;518.69,836.12;512.02,829.46;527.17,819.77" z_order="0">
+    </polygon>
+    <polygon label="pigment_network" source="manual" occluded="0" points="459.60,179.80;477.10,140.20;602.40,136.10;684.90,234.60;629.10,228.60;618.20,154.20;576.19,246.27;465.50,287.80;400.71,188.56;425.78,161.16" z_order="0">
+    </polygon>
+    <polygon label="pigment_network" source="manual" occluded="0" points="125.60,454.00;147.70,423.90;217.10,437.10;235.80,463.80;284.00,446.50;362.30,538.00;287.10,566.10;230.70,650.70;196.40,613.30;224.40,527.70" z_order="0">
+    </polygon>
+    <polygon label="pigment_network" source="manual" occluded="0" points="311.47,748.25;389.05,795.28;417.66,794.80;447.72,779.76;461.30,764.73;463.24,730.79;489.40,750.20;434.10,833.60;352.70,811.30;289.70,773.50" z_order="0">
+    </polygon>
+    <polygon label="pigment_network" source="manual" occluded="0" points="715.56,734.42;774.52,712.11;820.73,749.82;772.93,857.65;728.31,859.24;726.19,837.46;675.19,838.53;669.88,822.06;669.88,822.06;712.40,787.00" z_order="0">
+    </polygon>
+    <polygon label="pigment_network" source="manual" occluded="0" points="154.69,293.50;167.51,369.29;204.24,376.28;238.05,333.72;286.44,399.02;321.42,402.52;380.30,332.56;326.70,279.50;192.70,196.60;199.60,292.90" z_order="0">
+    </polygon>
+    <polygon label="pigment_network" source="manual" occluded="0" points="273.59,170.91;345.67,205.95;360.21,230.42;368.15,246.95;363.52,266.78;339.05,266.78;325.83,241.00;307.32,231.08;299.38,210.58;270.29,188.10" z_order="0">
+    </polygon>
+  </image>
+  <image id="45" name="DERM_249861.jpg" subset="default" task_id="3" width="1024" height="1024">
+    <polygon label="pigment_network" source="manual" occluded="0" points="524.40,190.16;587.84,223.47;628.28,235.36;642.56,261.53;625.11,266.29;594.19,253.60;579.12,244.08;560.09,232.98;542.64,221.88;508.54,225.05" z_order="0">
+    </polygon>
+    <polygon label="pigment_network" source="manual" occluded="0" points="366.75,244.78;468.73,223.40;506.56,266.99;508.21,311.40;455.57,310.58;406.22,304.00;383.20,295.77;371.68,284.26;348.65,272.74;357.70,254.65" z_order="0">
+    </polygon>
+    <polygon label="pigment_network" source="manual" occluded="0" points="268.88,445.46;180.06,503.02;136.47,471.77;153.74,406.80;185.81,398.58;230.23,341.83;215.42,312.22;260.65,285.08;299.31,259.59;345.37,335.25" z_order="0">
+    </polygon>
+    <polygon label="pigment_network" source="manual" occluded="0" points="501.60,591.80;644.90,582.70;680.40,595.00;547.68,693.01;499.16,697.12;475.31,715.21;425.14,707.81;409.51,685.60;373.33,664.22;397.18,623.92" z_order="0">
+    </polygon>
+    <polygon label="pigment_network" source="manual" occluded="0" points="278.99,450.39;347.63,515.67;380.61,522.40;407.53,555.38;438.48,584.99;431.08,607.20;312.00,642.90;219.10,578.90;279.00,542.60;258.10,476.60" z_order="0">
+    </polygon>
+    <polygon label="pigment_network" source="manual" occluded="0" points="701.48,326.20;731.08,326.20;763.98,364.03;763.16,480.82;690.78,585.27;643.91,574.58;634.04,530.16;685.85,476.71;657.07,419.96;670.22,360.74" z_order="0">
+    </polygon>
+  </image>
+  <image id="46" name="DERM_335217.jpg" subset="default" task_id="3" width="1024" height="1024">
+    <polygon label="pigment_network" source="manual" occluded="0" points="451.96,592.14;410.71,615.96;392.71,619.44;369.47,634.55;359.01,621.19;302.00,600.50;299.40,580.10;342.75,593.30;379.93,589.24;422.91,567.74" z_order="0">
+    </polygon>
+    <polygon label="pigment_network" source="manual" occluded="0" points="366.77,255.58;384.48,255.58;382.65,268.40;394.86,267.18;397.30,258.02;424.17,266.57;431.50,302.00;407.20,304.40;384.10,306.40;347.60,283.30" z_order="0">
+    </polygon>
+    <polygon label="pigment_network" source="manual" occluded="0" points="455.30,277.10;494.13,304.69;500.43,314.77;529.42,331.16;545.18,363.93;532.20,402.00;513.67,393.55;507.37,367.08;490.35,342.50;452.54,312.88" z_order="0">
+    </polygon>
+    <polygon label="pigment_network" source="manual" occluded="0" points="506.00,396.10;561.04,413.76;577.24,427.80;578.32,485.05;593.44,534.20;580.10,578.50;549.70,587.60;513.00,577.70;540.52,494.77;530.25,453.73" z_order="0">
+    </polygon>
+    <polygon label="pigment_network" source="manual" occluded="0" points="346.81,659.53;370.63,656.04;373.54,671.15;371.79,689.74;372.95,699.61;361.92,704.26;345.65,704.84;329.97,702.52;322.41,693.22;332.87,670.57" z_order="0">
+    </polygon>
+    <polygon label="pigment_network" source="manual" occluded="0" points="280.57,616.98;289.78,623.62;302.56,621.07;314.32,631.29;320.45,641.00;312.78,650.72;296.42,654.81;288.24,651.23;286.71,642.03;278.53,631.29" z_order="0">
+    </polygon>
+    <polygon label="pigment_network" source="manual" occluded="0" points="262.97,349.61;247.70,366.71;239.76,389.91;245.87,402.12;253.20,415.56;259.30,442.42;256.25,459.52;242.21,474.18;242.21,487.61;251.98,496.16;251.98,560.27;262.36,577.98;288.61,590.19;299.60,573.09;288.61,543.78;284.95,505.93;273.96,494.33;288.61,480.28;281.29,462.57;284.95,444.87;286.17,429.60;273.35,414.95;278.84,393.58;294.11,372.82;304.49,356.94;320.36,337.40;332.58,314.20;346.01,296.49;326.47,275.73;295.33,314.81" z_order="0">
+    </polygon>
+  </image>
+  <image id="47" name="DERM_483342.jpg" subset="default" task_id="3" width="1024" height="1024">
+    <polygon label="pigment_network" source="manual" occluded="0" points="373.90,343.60;505.30,327.20;595.40,291.50;777.20,362.20;901.55,534.71;910.10,631.84;890.67,678.46;848.71,731.30;781.88,774.81;724.38,798.13;597.72,795.79;516.91,771.71;481.17,738.29;433.77,690.89;360.72,648.93;319.54,622.51;311.77,563.46;253.49,554.13;251.94,480.31;280.69,402.61" z_order="0">
+    </polygon>
+  </image>
+  <image id="48" name="DERM_658029.jpg" subset="default" task_id="3" width="1024" height="1024">
+    <polygon label="pigment_network" source="manual" occluded="0" points="364.81,725.35;388.18,700.18;417.85,677.71;464.15,667.82;489.77,657.48;524.83,658.83;525.73,696.59;545.51,685.80;553.15,666.92;587.31,683.10;594.50,713.67;597.20,745.13;582.37,769.86;558.09,784.24;532.92,791.88;503.26,784.69;474.04,762.66;435.38,771.20;406.16,766.71;371.10,751.88" z_order="0">
+    </polygon>
+  </image>
+  <image id="49" name="DERM_661490.jpg" subset="default" task_id="3" width="1024" height="1024">
+    <polygon label="pigment_network" source="manual" occluded="0" points="712.52,600.63;745.67,627.67;731.71,648.60;695.08,637.26;694.21,652.09;719.50,669.53;685.49,707.03;642.76,676.51;644.50,629.41;681.13,606.74" z_order="0">
+    </polygon>
+    <polygon label="pigment_network" source="manual" occluded="0" points="110.76,245.93;137.45,260.06;163.35,263.20;174.34,290.67;179.05,311.08;161.00,322.85;149.23,336.98;121.75,333.84;100.56,315.01;113.90,280.47" z_order="0">
+    </polygon>
+    <polygon label="pigment_network" source="manual" occluded="0" points="457.88,734.39;502.04,749.35;501.33,812.75;479.96,844.80;452.18,824.86;446.48,812.04;465.00,787.10;455.74,766.45;447.91,750.78;450.04,739.38" z_order="0">
+    </polygon>
+    <polygon label="pigment_network" source="manual" occluded="0" points="61.30,378.60;131.96,378.59;130.39,398.21;142.95,414.69;204.17,416.26;258.33,489.26;263.04,534.00;124.89,517.52;113.90,471.99;41.70,416.30" z_order="0">
+    </polygon>
+    <polygon label="pigment_network" source="manual" occluded="0" points="150.80,704.30;118.60,676.10;153.90,659.60;184.55,690.21;174.34,700.41;185.33,711.40;194.75,763.99;183.76,785.97;141.38,757.71;128.03,724.74" z_order="0">
+    </polygon>
+    <polygon label="pigment_network" source="manual" occluded="0" points="261.60,774.40;291.80,750.30;318.19,749.55;334.47,765.05;329.82,792.97;255.38,813.90;229.01,802.27;215.06,793.74;196.45,780.56;199.50,766.60" z_order="0">
+    </polygon>
+    <polygon label="pigment_network" source="manual" occluded="0" points="571.85,792.09;685.82,784.97;682.25,820.58;685.82,847.65;630.26,891.81;561.87,889.68;541.93,865.46;549.05,843.38;573.98,832.69;565.44,809.90" z_order="0">
+    </polygon>
+    <polygon label="pigment_network" source="manual" occluded="0" points="172.24,241.74;192.28,309.52;213.29,379.22;253.39,387.81;302.08,365.85;323.08,323.84;318.31,270.38;286.60,260.10;226.65,215.01;192.28,212.14" z_order="0">
+    </polygon>
+    <polygon label="pigment_network" source="manual" occluded="0" points="287.80,193.40;341.88,216.90;343.62,238.71;327.05,268.36;311.35,260.51;300.89,243.07;297.40,228.24;287.81,223.01;286.93,204.69;284.32,198.59" z_order="0">
+    </polygon>
+    <polygon label="pigment_network" source="manual" occluded="0" points="470.95,152.37;530.25,185.51;613.98,162.83;619.21,215.16;583.45,257.02;563.39,279.70;525.02,253.53;503.22,236.09;464.85,223.88;462.23,186.38" z_order="0">
+    </polygon>
+    <polygon label="pigment_network" source="manual" occluded="0" points="620.95,233.47;641.88,244.81;664.56,274.46;647.12,286.67;621.83,283.18;607.00,290.16;610.49,274.46;613.98,264.00;613.98,253.53;617.46,241.32" z_order="0">
+    </polygon>
+    <polygon label="pigment_network" source="manual" occluded="0" points="681.13,431.44;702.06,440.16;716.89,464.58;738.69,549.18;697.70,575.34;661.94,574.47;654.97,539.59;630.55,529.12;636.65,509.06;669.79,479.41" z_order="0">
+    </polygon>
+  </image>
+</annotations>
